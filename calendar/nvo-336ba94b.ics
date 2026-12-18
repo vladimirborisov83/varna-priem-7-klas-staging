@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:НВО по математика
+BEGIN:VEVENT
+UID:nvo-336ba94b@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART:20270621T060000Z
+SUMMARY:НВО по математика
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:НВО по математика
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

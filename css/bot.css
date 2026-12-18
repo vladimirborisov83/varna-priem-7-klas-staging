@@ -1,0 +1,46 @@
+/* Чатът БЕЛМА. Зарежда се само където tools/build.mjs добавя бота. */
+
+.bot-open {
+    position: fixed; right: 16px; bottom: 16px; z-index: 900;
+    border: 0; border-radius: 999px; padding: 13px 20px;
+    font: inherit; font-weight: bold;
+    background: var(--blue); color: var(--on-blue); box-shadow: var(--shadow-hover); cursor: pointer;
+}
+.bot-open:hover { background: var(--blue-strong); }
+.bot-open[hidden], .bot-panel[hidden] { display: none; }
+
+.bot-panel {
+    position: fixed; right: 16px; bottom: 16px; z-index: 900;
+    display: flex; flex-direction: column;
+    width: 400px; height: min(620px, calc(100dvh - 32px));
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-hover); overflow: hidden;
+}
+
+.bot-header { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 16px; background: #1d5596; color: #fff; }
+.bot-header h2 { margin: 0 auto 0 0; font-size: 19px; color: inherit; }
+.bot-header button { border: 0; border-radius: 8px; min-height: 40px; padding: 6px 12px; font: inherit; font-size: 14px; background: rgb(0 0 0 / .18); color: inherit; cursor: pointer; }
+.bot-header .bot-close { min-width: 40px; font-size: 24px; line-height: 1; }
+
+.bot-log { flex: 1; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 10px; padding: 14px; background: var(--surface-2); }
+.bot-message { flex: none; align-self: flex-start; max-width: 92%; padding: 10px 13px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); overflow-wrap: anywhere; }
+.bot-message > * + * { margin-top: 8px; }
+.bot-message :is(ul, ol) { padding-left: 20px; }
+.bot-message a { color: var(--blue); }
+.bot-question { align-self: flex-end; background: var(--blue-soft); border-color: transparent; }
+.bot-question p { white-space: pre-wrap; }
+.bot-waiting { color: var(--text-2); }
+.bot-error { background: var(--err-bg); color: var(--err); border-color: transparent; }
+.bot-intro { max-width: 100%; }
+.bot-examples { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.bot-example { border: 1px solid var(--border); border-radius: 10px; padding: 9px 13px; font: inherit; text-align: left; background: var(--blue-soft); color: var(--blue); cursor: pointer; }
+
+.bot-form { display: flex; gap: 8px; padding: 10px 12px 4px; border-top: 1px solid var(--border); }
+.bot-form textarea { flex: 1; min-width: 0; resize: none; padding: 8px 10px; border: 1px solid var(--muted); border-radius: 8px; font: inherit; font-size: 16px; background: var(--surface); color: var(--text); }
+.bot-form .button:disabled { opacity: .6; }
+.bot-note { padding: 2px 12px 10px; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+
+@media (max-width: 600px) {
+    .bot-panel { inset: 0; width: auto; height: auto; border: 0; border-radius: 0; }
+}
+@media print { .bot-open, .bot-panel { display: none; } }

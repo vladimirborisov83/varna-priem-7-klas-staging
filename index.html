@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<!-- Позволени са само нашите файлове и броячът на посещения. sha256 е на скрипта за темата по-долу (проверява се в tests/security.test.js). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-q2CN9o4RqGG+L39rTm1P1gb5ftS10J2Esz3F2jPuDPA='; img-src 'self' https://vborisov.goatcounter.com; connect-src 'self' https://belma.gimnazii.workers.dev https://vborisov.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прием след 7-ми клас във Варна</title>
+<meta name="description" content="Училищата във Варна след 7-ми клас: специалности, минимални балове от първия етап на класиране, важни дати и ориентировъчен калкулатор на бала. Неофициален справочник.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#17477d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:title" content="Прием след 7-ми клас във Варна">
+<meta property="og:description" content="Училища, минимални балове и калкулатор на бала за прием след 7-ми клас във Варна.">
+<meta property="og:url" content="https://varna.gimnazii.eu/">
+<meta property="og:image" content="https://varna.gimnazii.eu/images/matematicheska-1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Сградата на Математическа гимназия „Д-р Петър Берон“ във Варна">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://varna.gimnazii.eu/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/sofia-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Темата се задава преди показването на страницата, за да няма примигване. Без избор следва устройството. -->
+<script>
+(() => {
+    let saved = null;
+    try { saved = localStorage.getItem("varna-theme"); } catch { /* без localStorage */ }
+    const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+<link rel="stylesheet" href="css/styles.css?v=cc63d3c">
+<script type="module" src="js/app.js?v=cc63d3c"></script>
+<!-- Анонимна статистика на посещенията, без бисквитки (GoatCounter). Скриптът е копие при нас. Не брои localhost. -->
+<meta name="bot-url" content="https://belma.gimnazii.workers.dev/ask">
+<link rel="stylesheet" href="css/bot.css?v=cc63d3c">
+<script type="module" src="js/bot-ui.js?v=cc63d3c"></script>
+</head>
+<body>
+<div class="staging-banner" role="note">Тестова версия – може да има грешки. Истинският сайт е <a href="https://varna.gimnazii.eu/">varna.gimnazii.eu</a>.</div>
+<a class="skip-link" href="#main">Към съдържанието</a>
+
+<!-- Икони: Lucide (lucide.dev), лиценз ISC -->
+<svg class="icon-sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="i-calendar-plus" viewBox="0 0 24 24"><path d="M8 2v4" /><path d="M16 2v4" /><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" /><path d="M3 10h18" /><path d="M16 19h6" /><path d="M19 16v6" /></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></symbol>
+    <symbol id="i-math" viewBox="0 0 24 24"><path d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2" /></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" /></symbol>
+    <symbol id="i-vocational" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></symbol>
+    <symbol id="i-secondary" viewBox="0 0 24 24"><path d="M14 22v-4a2 2 0 1 0-4 0v4" /><path d="m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10" /><path d="M18 5v17" /><path d="m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6" /><path d="M6 5v17" /><circle cx="12" cy="9" r="2" /></symbol>
+    <symbol id="i-specialized" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" /><path d="M11 12 5.12 2.2" /><path d="m13 12 5.88-9.8" /><path d="M8 7h8" /><circle cx="12" cy="17" r="5" /><path d="M12 18v-2h-.5" /></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+    <symbol id="i-admission" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /><circle cx="12" cy="12" r="10" /></symbol>
+    <symbol id="i-classes" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></symbol>
+</svg>
+
+<header class="site-header">
+    <div class="top-garland" aria-hidden="true" hidden></div>
+    <button type="button" class="theme-toggle" id="theme-toggle" hidden>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <span id="theme-label"></span>
+    </button>
+    <div class="hero">
+        <div class="hero-main">
+            <h1>Прием след <span class="nowrap">7-ми</span> клас във Варна</h1>
+            <p>Училища, специалности, минимални балове и калкулатор на бала&nbsp;– всичко на едно място.</p>
+            <div class="hero-actions">
+                <a class="hero-button hero-button-primary" href="#chances"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg>Виж къде да кандидатстваш</a>
+                <a class="hero-button" href="#schools"><svg class="icon" aria-hidden="true"><use href="#i-secondary"/></svg>Разгледай училищата</a>
+            </div>
+        </div>
+        <!-- Попълва се от js/app.js; мястото е запазено, за да не подскача страницата. -->
+        <a class="countdown is-loading" id="countdown" href="#dates">
+            <span class="countdown-number" id="countdown-number"></span>
+            <span class="countdown-text">
+                <span class="countdown-label" id="countdown-label"></span>
+                <span class="countdown-date" id="countdown-date"></span>
+            </span>
+        </a>
+    </div>
+</header>
+
+<nav class="site-nav" id="site-nav" aria-label="Основни раздели">
+    <!-- #top без елемент с такова id: браузърът сам отива в началото -->
+    <a class="site-brand" href="#top" aria-label="Към началото на страницата" title="Към началото"><img src="img/logo.svg" alt="" width="40" height="40"></a>
+    <div class="site-nav-links">
+        <a href="#schools">Училища</a>
+        <a href="#private"><span class="nav-long">Частни училища</span><span class="nav-short">Частни</span></a>
+        <a href="#apply"><span class="nav-long">Кандидатстване</span><span class="nav-short">Стъпки</span></a>
+        <a href="#dates"><span class="nav-long">Важни дати</span><span class="nav-short">Дати</span></a>
+        <a href="#calculator">Калкулатор</a>
+        <a href="#nvo"><span class="nav-long">Изпитите НВО</span><span class="nav-short">НВО</span></a>
+        <a href="#chances"><span class="nav-long">Къде да кандидатствам?</span><span class="nav-short">Шансове</span></a>
+        <a href="#glossary">Речник</a>
+    </div>
+</nav>
+
+<main id="main" class="container">
+    <section id="schools" aria-labelledby="schools-heading">
+        <h2 id="schools-heading">Държавни и общински училища във Варна</h2>
+        <p class="muted" id="schools-year"></p>
+
+        <form class="controls" role="search" aria-label="Търсене и филтриране на училища">
+            <div class="field">
+                <label for="search">Търсене</label>
+                <input type="search" id="search" name="q" placeholder="Име, съкращение (ВТГ, ПМГ), специалност…" autocomplete="off">
+            </div>
+            <div class="field">
+                <label for="sort">Подредба</label>
+                <select id="sort" name="sort"></select>
+            </div>
+            <div class="field">
+                <span class="field-label" id="type-label">Вид училище</span>
+                <div class="chip-group" id="type-filter" role="group" aria-labelledby="type-label"></div>
+            </div>
+            <div class="field">
+                <label for="max-score">Минимален бал до: <output id="max-score-value" for="max-score">без ограничение</output></label>
+                <input type="range" id="max-score" min="50" max="500" step="10" value="500">
+            </div>
+        </form>
+
+        <div class="results-line">
+            <p id="results-count" aria-live="polite">Зареждане на училищата…</p>
+            <button type="button" class="button button-secondary" id="clear-filters">Изчисти филтрите</button>
+        </div>
+
+        <div class="chip-group view-switch" id="view-switch" role="group" aria-label="Покажи училищата като">
+            <button type="button" class="chip" data-view="list" aria-pressed="true">Списък</button>
+            <button type="button" class="chip" data-view="map" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Карта</button>
+        </div>
+
+        <div id="school-grid" class="school-grid"></div>
+
+        <div id="map" class="school-map" hidden>
+            <div class="chip-group" id="map-views" role="group" aria-label="Част от града"></div>
+            <div class="map-layout">
+                <div class="map-box" id="map-box"></div>
+                <div class="map-selected" id="map-selected" aria-live="polite"></div>
+            </div>
+            <p class="hint">Опростена схема, не е за ориентиране по улиците. Близките знаци са раздалечени, а линийка сочи точното място.
+                Карта: © участниците в <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> (ODbL).</p>
+        </div>
+        <noscript><p class="notice notice-error">За търсенето и калкулатора е нужен JavaScript.</p></noscript>
+    </section>
+
+    <section id="private" class="panel" aria-labelledby="private-heading">
+        <h2 id="private-heading">Частни училища</h2>
+        <p class="muted">
+            Всяко приема в 8-ми клас по свои правила – с документи, среща или тест. Няма данни за минимален бал, затова
+            тези училища не участват в калкулатора и в „Къде да кандидатствам?“. Обучението е платено – за таксата питай училището.
+        </p>
+        <p class="notice notice-info"><strong>Провери сроковете навреме.</strong> Някои частни училища сключват договори още преди резултатите от държавното класиране.</p>
+        <div id="private-grid" class="private-grid"></div>
+        <p class="hint" id="private-info"></p>
+    </section>
+
+    <!-- Стъпки и въпроси за кандидатстването. Статичен текст по Наредба № 10 (чл. 54–72, 94а, 95): провери го всяка година; датите се сверяват с calendar в tests/apply.test.js. -->
+    <section id="apply" class="panel" aria-labelledby="apply-heading">
+        <h2 id="apply-heading">Как се кандидатства</h2>
+        <p class="muted">Пътят от изпитите до записването в 8-ми клас по държавния план-прием, с датите за 2027 г.</p>
+        <p class="nvo-jump"><a class="button button-secondary" href="#apply-steps">Стъпките</a> <a class="button button-secondary" href="#faq">Често задавани въпроси</a></p>
+
+        <h3 class="nvo-subject" id="apply-steps">Стъпка по стъпка</h3>
+        <ol class="steps">
+            <li>
+                <h4>Избери паралелки</h4>
+                <p class="step-date">До юли</p>
+                <p>Кандидатства се за конкретна паралелка, а не само за училище. Разгледай <a href="#schools">училищата</a> и виж <a href="#chances">къде имаш шанс</a>. Окончателният списък с паралелки и места е в план-приема за годината, който РУО – Варна публикува.</p>
+            </li>
+            <li>
+                <h4>Изпит за способности – само ако паралелката го изисква</h4>
+                <p class="step-date">Заявление: <time datetime="2027-05-17">17</time> – <time datetime="2027-05-28">28 май</time></p>
+                <p>Отнася се за паралелки с изпит по изобразително изкуство, музика или спорт. Заявлението се подава чрез директора на училището, в което учиш сега.</p>
+            </li>
+            <li>
+                <h4>Яви се на НВО</h4>
+                <p class="step-date">БЕЛ: <time datetime="2027-06-18">18 юни</time>, математика: <time datetime="2027-06-21">21 юни</time></p>
+                <p>За двата изпита не се подава заявление. Провеждат се в твоето училище. Носи документ за самоличност (лична или ученическа карта). Резултатите излизат до <time datetime="2027-07-02">2 юли</time>. <a href="#nvo">Какво се изисква на НВО</a></p>
+            </li>
+            <li>
+                <h4>Подай заявление с подредени желания</h4>
+                <p class="step-date"><time datetime="2027-07-09">9</time> – <time datetime="2027-07-12">12 юли</time></p>
+                <p>Заявлението се попълва от родителите в електронната платформа за прием, с индивидуалния код на ученика. Можете да го направите сами или с помощ от училището ви, или от друго училище, определено от РУО – Варна. За професионални паралелки е нужно и медицинско свидетелство от личния лекар.</p>
+            </li>
+            <li>
+                <h4>Виж резултата от 1. етап</h4>
+                <p class="step-date"><time datetime="2027-07-14">14 юли</time></p>
+                <p>Класират те само по едно желание – най-предното, за което балът ти стига.</p>
+            </li>
+            <li>
+                <h4>Запиши се или изчакай 2. етап</h4>
+                <p class="step-date"><time datetime="2027-07-15">15</time> – <time datetime="2027-07-19">19 юли</time></p>
+                <div class="table-wrap">
+                    <table class="exams-table">
+                        <thead><tr><th scope="col">Резултат от 1. етап</th><th scope="col">Какво да направиш</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Приет(а) по първо желание</th><td>Запиши се в срока. Иначе губиш мястото.</td></tr>
+                            <tr><th scope="row">Приет(а) по второ или следващо желание</th><td>Запиши се <strong>или</strong> подай заявление за 2. етап в училището, в което си приет(а). Ако не направиш нито едно от двете, губиш мястото.</td></tr>
+                            <tr><th scope="row">Не си приет(а) никъде</th><td>Не подаваш нищо – участваш автоматично във 2. етап.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </li>
+            <li>
+                <h4>2. етап</h4>
+                <p class="step-date">Резултати: <time datetime="2027-07-21">21 юли</time>, записване: <time datetime="2027-07-22">22</time> – <time datetime="2027-07-23">23 юли</time></p>
+                <p>Оставаш на мястото си от 1. етап или минаваш на по-предно желание. След това трябва да се запишеш, иначе губиш мястото.</p>
+            </li>
+            <li>
+                <h4>3. и 4. етап – ако още не си записан(а)</h4>
+                <p class="step-date">Заявления: <time datetime="2027-07-27">27</time> – <time datetime="2027-07-28">28 юли</time> и <time datetime="2027-08-03">3</time> – <time datetime="2027-08-04">4 август</time></p>
+                <p>За всеки от тези етапи се подава ново заявление, в което се подреждат само паралелки със свободни места. Може да участва и ученик, който досега не е кандидатствал.</p>
+            </li>
+        </ol>
+        <p>След 4. етап останалите места се попълват от самите училища до <time datetime="2027-09-10">10 септември</time>. Всички срокове са във <a href="#dates">„Важни дати“</a>, откъдето можеш да ги добавиш в календара си.</p>
+
+        <div class="apply-docs">
+            <h4>Документи за записване</h4>
+            <ul>
+                <li>заявление до директора;</li>
+                <li>оригинал на свидетелството за основно образование;</li>
+                <li>оригинал на медицинско свидетелство от личния лекар – само за професионални паралелки.</li>
+            </ul>
+            <p class="hint">Някои училища искат и други документи. Провери на сайта на училището, преди да отидеш.</p>
+        </div>
+
+        <h3 class="nvo-subject" id="faq">Често задавани въпроси</h3>
+
+        <h4 class="faq-group">Желания и класиране</h4>
+        <details class="nvo-part">
+            <summary>Как да подредя желанията си?</summary>
+            <p>По реда, в който наистина ги искаш. Класирането започва от първото желание и те приема по най-предното, за което балът ти стига. Затова мечтаната паралелка на първо място не намалява шанса ти за следващите.</p>
+            <p>Добави и паралелки с по-нисък минимален бал от твоя. Ако посочиш само такива с много висок бал, може да не те приемат никъде на този етап.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Колко желания мога да посоча?</summary>
+            <p>Колкото искаш. Броят на училищата и на желанията не е ограничен. Едно желание е един профил или една специалност в едно училище.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Приеха ме по второ желание. Ще загубя ли мястото си, ако участвам във 2. етап?</summary>
+            <p>Не, ако подадеш заявлението за 2. етап в срок. Тогава или оставаш на същото място, или минаваш на по-предно желание. След 2. етап обаче трябва да се запишеш там, където си класиран(а).</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Мога ли да сменя желанията си за 2. етап?</summary>
+            <p>Не. За 2. етап желанията не се променят и не се пренареждат. Нов списък се прави чак за 3. и 4. етап, и то само с паралелки, в които има свободни места.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Записах се, но размислих. Мога ли да си изтегля документите?</summary>
+            <p>Можеш, но губиш мястото. След това можеш да участваш в следващ етап за свободните места, ако има такъв.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Какво става, ако не ме приемат и на 4. етап?</summary>
+            <p>РУО – Варна обявява останалите свободни места до <time datetime="2027-08-17">17 август</time>. За тях се кандидатства направо в училището: със заявление до директора и оригинал на свидетелството, а за професионална паралелка и с медицинско свидетелство. Училището класира кандидатите по бал.</p>
+        </details>
+
+        <h4 class="faq-group">Бал и изпити</h4>
+        <details class="nvo-part">
+            <summary>Как се смята балът?</summary>
+            <p>Сборът е от точките от НВО по БЕЛ и по математика, умножени по коефициентите на паралелката, и точките за две оценки от свидетелството. Най-много са 500 точки. Формулата е различна за всяка паралелка, затова един и същ ученик има различен бал на различни места. <a href="#calculator">Към калкулатора</a></p>
+        </details>
+        <details class="nvo-part">
+            <summary>Балът ми е над минималния от 2026 г. Сигурно ли е, че ще ме приемат?</summary>
+            <p>Не. Минималният бал е балът на последния приет и зависи от кандидатите и местата през годината. Гледай го като ориентир и виж как се е променял: в „Повече информация“ за всяко <a href="#schools">училище</a> са баловете от няколко години.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Какво става, ако двама ученици имат равен бал?</summary>
+            <p>Ако местата не стигат, първо се сравнява сборът от резултатите им от НВО, после сборът от точките за двете оценки, които влизат в бала, и накрая средният резултат от оценките по основните предмети в 7-ми клас. Ако и той е равен, приемат и двамата.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Какво става, ако не се явя на единия изпит от НВО?</summary>
+            <p>Пак можеш да кандидатстваш, но за този изпит се броят 0 точки.</p>
+            <p>Ако причината е болничен престой, задължителна изолация или карантина, или смърт в семейството до един месец преди изпита, родителите могат да поискат явяване на допълнителна дата. Заявлението се подава в РУО до 7 работни дни след изпита. За тези ученици има отделно класиране, затова попитайте в РУО, преди да подадете и обикновено заявление.</p>
+        </details>
+
+        <h4 class="faq-group">Особени случаи</h4>
+        <details class="nvo-part">
+            <summary>Мога ли да кандидатствам и в друг град?</summary>
+            <p>Да. Можеш да кандидатстваш едновременно в повече от една област. Всяка област прави свое класиране, а в платформата избираш за коя подреждаш желания. Записването става с оригинала на свидетелството, затова накрая избираш едно училище.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Как се кандидатства в Спортното училище и в Училището по изкуствата?</summary>
+            <p>Спортно училище „Георги Бенковски“ и Национално училище по изкуствата „Добри Христов“ приемат ученици отделно от общото класиране, с изпит за способности. Документите се подават в самото училище, а сроковете са на неговия сайт.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>А в частно училище?</summary>
+            <p>Частните училища не участват в това класиране и имат свои условия и срокове. Виж <a href="#private">„Частни училища“</a>.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Има ли отделен ред за деца със здравословни проблеми или специални потребности?</summary>
+            <p>Да. Ученици с хронични заболявания, с увреждания или със специални образователни потребности, както и ученици от центрове за настаняване от семеен тип и приемни семейства, могат да бъдат приети по документи, преди общото класиране. Документите се подават още през април и май – виж <a href="#dates">„Важни дати“</a> и попитай в РУО – Варна.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Какво става с близнаците?</summary>
+            <p>Ако единият бъде приет в паралелка, другият може да бъде приет в същата паралелка над определения брой места. За реда попитайте в РУО – Варна или в училището.</p>
+        </details>
+        <details class="nvo-part">
+            <summary>Към кого да се обърна за помощ?</summary>
+            <p>Към класния ръководител и към РУО – Варна, което провежда класирането. Центърът за кариерно ориентиране – Варна консултира безплатно ученици и родители: бул. „Цар Освободител“ № 27 (Младежкия дом), тел. <a href="tel:+35952988933">052 988 933</a>, <a href="https://cko-varna.bg/" target="_blank" rel="noopener noreferrer">cko-varna.bg</a>.</p>
+        </details>
+
+        <p class="hint nvo-sources">Обобщение, а не официален документ. Източници:
+            <a href="https://www.mon.bg/nfs/2025/06/naredba10-2016-organizacziya-dejnostite_21102025-1.pdf" target="_blank" rel="noopener noreferrer">Наредба № 10 от 2016 г., чл. 54–72, 94а–94в и 95 (МОН, редакция от октомври 2025 г.)</a>;
+            <a href="https://www.mon.bg/nfs/2026/08/zapoved-grafik2027-2028-31082026.pdf" target="_blank" rel="noopener noreferrer">график на приема за 2027/2028 г. (МОН)</a>;
+            <a href="https://cko-varna.bg/wp-content/uploads/2026/04/%D0%94%D0%B5%D0%B9%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B0%D1%82%D0%B0-2026-2027.pdf" target="_blank" rel="noopener noreferrer">дейности по приема за 2026/2027 г. (ЦКО – Варна)</a>.
+            РУО – Варна публикува указания за 2027 г. преди кампанията. Ако има разлика, важат те.
+        </p>
+    </section>
+
+    <section id="dates" class="panel" aria-labelledby="dates-heading">
+        <h2 id="dates-heading">Важни дати</h2>
+        <p class="muted" id="dates-intro">Графикът на НВО, изпитите за способности и класирането според заповедите на МОН.</p>
+        <div id="dates-next"></div>
+        <div class="chip-group dates-filters" id="dates-filters" role="group" aria-label="Покажи датите за"></div>
+        <div class="calendar-add">
+            <a class="button button-primary" id="calendar-add" href="calendar/all.ics"></a>
+            <p class="hint">Записва датите в календара на телефона или компютъра. Ако МОН ги промени, записаното няма да се обнови само – провери тук отново.</p>
+        </div>
+        <div id="dates-list"></div>
+        <p class="hint" id="dates-sources"></p>
+    </section>
+
+    <section id="calculator" class="panel" aria-labelledby="calculator-heading">
+        <h2 id="calculator-heading">Калкулатор на бала</h2>
+        <p class="muted">
+            Балът се формира от точките на НВО по български език и литература и точките по математика, умножени по
+            коефициентите на конкретната паралелка, плюс точките от две оценки в свидетелството за основно образование.
+            Коефициентите и предметите от свидетелството са различни <strong>за всяка паралелка</strong> – избери
+            паралелка и те ще се попълнят автоматично.
+        </p>
+        <p class="muted">
+            Още нямаш резултати? Въведи очакваните от теб точки (например от пробен изпит) и помисли и за
+            най-лошия случай, който може да се получи.
+        </p>
+
+        <form id="calc-form" class="calc-grid" novalidate>
+            <div class="field full">
+                <label for="calc-school">Училище</label>
+                <select id="calc-school" name="school" required>
+                    <option value="">Избери училище…</option>
+                </select>
+            </div>
+
+            <div class="field full" id="calc-class-field" hidden>
+                <label for="calc-class">Паралелка</label>
+                <select id="calc-class" name="class">
+                    <option value="">Не съм избрал(а) – сравни с всички паралелки</option>
+                </select>
+            </div>
+
+            <div class="field full">
+                <label for="calc-weights">Коефициенти на НВО</label>
+                <select id="calc-weights" name="weights" aria-describedby="calc-weights-hint"></select>
+                <p class="hint" id="calc-weights-hint">Най-често и двата резултата се удвояват. Някои паралелки утрояват единия.</p>
+            </div>
+
+            <div class="field">
+                <label for="calc-bel">НВО – Български език и литература (0–100 т.)</label>
+                <input type="text" id="calc-bel" name="bel" inputmode="decimal" autocomplete="off" required placeholder="Напр. 90 или 88,5">
+            </div>
+            <div class="field">
+                <label for="calc-math">НВО – Математика (0–100 т.)</label>
+                <input type="text" id="calc-math" name="math" inputmode="decimal" autocomplete="off" required placeholder="Напр. 85 или 91,25">
+            </div>
+
+            <div class="field">
+                <label for="calc-grade1" id="calc-grade1-label">Оценка от свидетелството – 1-ви предмет</label>
+                <select id="calc-grade1" name="grade1" required aria-describedby="calc-grades-hint">
+                    <option value="">Избери оценка…</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="calc-grade2" id="calc-grade2-label">Оценка от свидетелството – 2-ри предмет</label>
+                <select id="calc-grade2" name="grade2" required aria-describedby="calc-grades-hint">
+                    <option value="">Избери оценка…</option>
+                </select>
+            </div>
+            <p class="hint full" id="calc-grades-hint">
+                Двата предмета не са задължително математика и БЕЛ – може да са информатика, физика, чужд език и др.
+                Отличен = 50 т., Много добър = 39 т., Добър = 26 т., Среден = 15 т.
+            </p>
+
+            <div class="calc-actions full">
+                <button type="submit" class="button button-primary">Изчисли бала</button>
+                <button type="reset" class="button button-secondary">Изчисти</button>
+            </div>
+        </form>
+
+        <div id="calc-result" class="calc-result" role="status" aria-live="polite"></div>
+
+        <p class="hint">
+            Калкулаторът е ориентир, а не официално изчисление. Не включва НВО по чужд език, изпит за способности
+            и точки от олимпиади. Минималните балове се променят всяка година.
+        </p>
+    </section>
+
+    <!-- Изисквания за НВО. Статичен текст: провери го всяка есен по новия модел на МОН (датата се сверява с calendar в tests/nvo.test.js). -->
+    <section id="nvo" class="panel" aria-labelledby="nvo-heading">
+        <h2 id="nvo-heading">НВО: какво се изисква</h2>
+        <p class="muted">Какво включват двата изпита след 7-ми клас през 2027 г., как протичат и как се оценяват. Към всеки изпит ще намериш и тестове за упражнение от предишни години.</p>
+        <p class="nvo-jump" id="exams"><!-- #exams: адресът на бившия раздел „НВО от предишни години“ --><a class="button button-secondary" href="#nvo-bel">Български език</a> <a class="button button-secondary" href="#nvo-math">Математика</a></p>
+
+        <h3 class="nvo-subject" id="nvo-bel">Български език и литература (БЕЛ)</h3>
+        <dl class="nvo-facts">
+            <div><dt>Дата</dt><dd><time datetime="2027-06-18T09:00">18 юни 2027</time><span>петък, 9:00 ч.</span></dd></div>
+            <div><dt>Задачи</dt><dd>26<span>25 в теста и преразказ</span></dd></div>
+            <div><dt>Време</dt><dd>165 мин.<span>75 + 90 мин. в две части</span></dd></div>
+            <div><dt>Точки</dt><dd>100<span>65 от теста и 35 от преразказа</span></dd></div>
+        </dl>
+        <p>Според МОН изпитите след 7-ми клас през 2027 г. остават без промяна спрямо 2026 г. Най-много точки носи задачата за преразказ (35 т.), следвана от поправянето на грешки в текст (14 т. през 2024 г.). Двете заедно дават почти половината от точките на изпита.</p>
+
+        <details class="nvo-part" open>
+            <summary>Задачи и точки по БЕЛ</summary>
+            <p>В изпита има 18 задачи с избираем отговор, 6 с кратък свободен отговор, 1 с разширен свободен отговор и 1 за създаване на текст (преразказът).</p>
+            <div class="table-wrap">
+                <table class="exams-table nvo-tasks">
+                    <thead><tr><th scope="col">Задачи</th><th scope="col">Какво се иска</th><th scope="col">Точки</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">1–12</th><td>Избираем отговор: разбиране на нехудожествен текст и таблица, значение на думите, части на речта, вид на изречението</td><td>19 <span class="hint">(по 1 или 2)</span></td></tr>
+                        <tr><th scope="row">13–16</th><td>Кратък отговор: граматика, преобразуване на изречение, предаване на чужда реч</td><td>10 <span class="hint">(по 2 или 3)</span></td></tr>
+                        <tr><th scope="row">17</th><td>Преписване на текст с поправяне на правописните, граматичните и пунктуационните грешки</td><td>14</td></tr>
+                        <tr><th scope="row">18–23</th><td>Избираем отговор: литература – герои, теми, внушения, изразни средства</td><td>12 <span class="hint">(по 2)</span></td></tr>
+                        <tr><th scope="row">24</th><td>Кратък отговор: литература – например кой герой е описан</td><td>4</td></tr>
+                        <tr><th scope="row">25</th><td>Тълкуване на цитат от изучавана творба в 3–4 изречения</td><td>6</td></tr>
+                        <tr><th scope="row">26</th><td>Подробен преразказ на непознат художествен текст</td><td>35</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="hint">Точките по задачи са от ключа за НВО 2024. Моделът за 2027 г. определя броя на задачите, времето и общо 100 точки, но не и точките за всяка задача, затова е възможна малка разлика.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Как протича преразказът</summary>
+            <ol class="nvo-steps">
+                <li>На дъската се записват заглавието, дидактическата задача и непознатите думи, ако има такива.</li>
+                <li>Текстът се слуша <strong>веднъж</strong>, от аудиозапис.</li>
+                <li>Всеки получава текста на лист и го чете сам <strong>15 минути</strong>. После листовете се събират.</li>
+                <li>В останалото време – около <strong>75 минути</strong> – се пише преразказът. Може да се ползва чернова.</li>
+            </ol>
+            <p>При слушането и четенето <strong>не се водят бележки</strong>, затова е важно да се упражняват и паметта, и концентрацията.</p>
+            <p class="hint">По инструктажа за квесторите за НВО през 2025/2026 г.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Как се оценява преразказът</summary>
+            <div class="table-wrap">
+                <table class="exams-table">
+                    <thead><tr><th scope="col">Критерий</th><th scope="col">Точки</th></tr></thead>
+                    <tbody>
+                        <tr class="nvo-group"><th scope="row">Създаване на преразказа</th><td>20</td></tr>
+                        <tr><td>Фактите са предадени вярно</td><td>0–4</td></tr>
+                        <tr><td>Преразказът е подробен</td><td>0–4</td></tr>
+                        <tr><td>Текстът е свързан и завършен</td><td>0–2</td></tr>
+                        <tr><td>Пряката реч е превърната в непряка или полупряка</td><td>0–3</td></tr>
+                        <tr><td>Предадено е това, което е известно на героя или на неутралния разказвач</td><td>0–3</td></tr>
+                        <tr><td>Последователността отговаря на неговата гледна точка</td><td>0–2</td></tr>
+                        <tr><td>Основното глаголно време е подходящо</td><td>0–2</td></tr>
+                        <tr class="nvo-group"><th scope="row">Език и оформяне</th><td>15</td></tr>
+                        <tr><td>Правопис</td><td>0–3</td></tr>
+                        <tr><td>Граматика</td><td>0–4</td></tr>
+                        <tr><td>Пунктуация</td><td>0–2</td></tr>
+                        <tr><td>Стилово уместни думи и изрази</td><td>0–3</td></tr>
+                        <tr><td>Абзаци, ясен почерк, прегледни поправки</td><td>0–3</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Празен лист, текст без връзка с изходния или нечетлив почерк получават 0 точки.</p>
+            <h4>Какво е дидактическа задача?</h4>
+            <p>Тя казва от чие име се преразказва:</p>
+            <ul class="nvo-list">
+                <li><strong>От името на неутрален разказвач</strong> – в 3. лице, без „аз“ и без собствени оценки и коментари. Така беше през 2022, 2023 и 2024 г.</li>
+                <li><strong>От името на посочен герой</strong> – в 1. лице. Героят разказва само това, което е видял, чул, научил или предполага. Чуждите мисли се предават като предположение: „стори ми се, че се натъжи“.</li>
+            </ul>
+            <p>Пряката реч се преобразува: <em>„Ела утре!“ – каза ми дядо.</em> → <em>Дядо ми каза да отида на другия ден.</em></p>
+            <p class="hint">По критериите, публикувани през 2022 г. Ако МОН обяви нови за 2027 г., важат те.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Теми по български език</summary>
+            <p>Изпитът обхваща наученото от 5-ти до 7-ми клас включително:</p>
+            <ol class="nvo-topics">
+                <li><strong>Видове текст</strong> – разговорен, научен, медиен и художествен</li>
+                <li><strong>Извличане и обработване на информация</strong> от научен, медиен и художествен текст</li>
+                <li><strong>Звукови промени</strong> – подвижно и непостоянно ъ, променливо я, думи с разлика между изговор и правопис</li>
+                <li><strong>Видове думи</strong> според значението и звуковия им състав – например синоними, антоними, омоними</li>
+                <li><strong>Думата като лексикално средство</strong> в текста</li>
+                <li><strong>Причастия и деепричастие</strong></li>
+                <li><strong>Местоимения</strong> – лични, възвратни, притежателни, показателни, въпросителни, относителни, отрицателни, обобщителни, неопределителни</li>
+                <li><strong>Глаголни времена</strong> – минало свършено, минало несвършено, минало неопределено, минало предварително, бъдеще в миналото</li>
+                <li><strong>Наклонение на глагола</strong> и преизказни форми</li>
+                <li><strong>Съвместна употреба</strong> на времена и наклонения</li>
+                <li><strong>Неизменяеми части на речта</strong> – наречие, предлог, съюз, междуметие, частица</li>
+                <li><strong>Главни и второстепенни части</strong> на простото изречение</li>
+                <li><strong>Еднородни и обособени части</strong> в простото изречение</li>
+                <li><strong>Сложно изречение</strong> – съчинено, съставно и смесено</li>
+                <li><strong>Чужда реч</strong> – пряка, непряка и полупряка</li>
+            </ol>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Произведения по литература</summary>
+            <dl class="nvo-works">
+                <div><dt>Различни разкази за човека и света</dt><dd>„Хайдути“ – Христо Ботев</dd></div>
+                <div><dt>Човекът и природата</dt><dd>„Хубава си, моя горо“ – Любен Каравелов</dd><dd>„Отечество любезно, как хубаво си ти!“ – Иван Вазов</dd></div>
+                <div><dt>Човекът и изкуството</dt><dd>„Косачи“ – Елин Пелин</dd><dd>„Художник“ – Веселин Ханчев</dd><dd>„Под игото“, главата „Представлението“ – Иван Вазов</dd></div>
+                <div><dt>Човекът и другите</dt><dd>„Под игото“, главата „Радини вълнения“ – Иван Вазов</dd><dd>„Братчетата на Гаврош“ – Христо Смирненски</dd><dd>„Серафим“ – Йордан Йовков</dd></div>
+                <div><dt>Българинът във възрожденския свят</dt><dd>„Стани, стани, юнак балкански“ и „Вятър ечи, Балкан стене“ – Добри Чинтулов</dd><dd>„На прощаване в 1868 г.“ – Христо Ботев</dd><dd>„Немили-недраги“, глави I, II, III, V, X и епилог – Иван Вазов</dd><dd>„Една българка“, „Опълченците на Шипка“ и „Българският език“ – Иван Вазов</dd></div>
+                <div><dt>Човекът в обществото – норми, ценности и конфликти</dt><dd>„До Чикаго и назад“ (откъс) и „Бай Ганьо пътува“ – Алеко Константинов</dd><dd>„Неразделни“ – Пенчо Славейков</dd><dd>„Заточеници“ – Пейо Яворов</dd><dd>„По жътва“ – Елин Пелин</dd><dd>„По жицата“ – Йордан Йовков</dd></div>
+            </dl>
+            <p>За всяка творба е полезно да се знаят авторът, жанрът, главните герои, сюжетът, основната идея и няколко ключови цитата с техния смисъл.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Тестове по БЕЛ от предишни години</summary>
+            <p>За упражнение. Отговорите са в края на всеки файл.</p>
+            <div id="exams-bel" class="table-wrap"></div>
+            <p class="hint" id="exams-bel-note"></p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Резултати по БЕЛ и текстове от предишни години</summary>
+            <h4>Среден резултат по БЕЛ (от 100 точки)</h4>
+            <div class="table-wrap">
+                <table class="exams-table">
+                    <thead><tr><th scope="col">Година</th><th scope="col">България</th><th scope="col">Област Варна</th><th scope="col">Град Варна</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">2026</th><td>55,26</td><td>60,43</td><td>66,98</td></tr>
+                        <tr><th scope="row">2025</th><td>55,91</td><td>62,14</td><td>69,03</td></tr>
+                        <tr><th scope="row">2024</th><td>54,61</td><td>60,24</td><td>66,49</td></tr>
+                        <tr><th scope="row">2023</th><td>55,04</td><td>61,18</td><td>68,16</td></tr>
+                        <tr><th scope="row">2022</th><td>53,63</td><td>60,73</td><td>68,19</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="hint">Числата за Варна са изчислени за този сайт от <a href="https://data.egov.bg/data?sort=name&amp;order=asc&amp;tag%5B0%5D=3852" target="_blank" rel="noopener noreferrer">резултатите по училища на МОН</a> (<a href="https://github.com/ivandavidov/nvo/tree/main/data/mon" target="_blank" rel="noopener noreferrer">копие на файловете</a>) според броя на явилите се ученици. Не са официално обявени и може леко да се различават от други публикации.</p>
+            <h4>Текстове за преразказ</h4>
+            <div class="table-wrap">
+                <table class="exams-table">
+                    <thead><tr><th scope="col">Година</th><th scope="col">Разказ</th><th scope="col">Автор</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">2026</th><td>„Задача №18“</td><td>Христо Раянов</td></tr>
+                        <tr><th scope="row">2025</th><td>„Урок по японски“</td><td>Виктория Бешлийска</td></tr>
+                        <tr><th scope="row">2024</th><td>„Изборът“</td><td>Кристин Димитрова</td></tr>
+                        <tr><th scope="row">2023</th><td>„Ева, която расте и се смалява“</td><td>Иванка Могилска</td></tr>
+                        <tr><th scope="row">2022</th><td>„Талисманът“</td><td>Красимир Бачков</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="hint">Текстовете от 2022, 2023 и 2024 г. са в <a href="#exams-bel">тестовете от предишни години</a>.</p>
+        </details>
+
+        <p class="hint nvo-sources">Източници за БЕЛ:
+            <a href="https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf" target="_blank" rel="noopener noreferrer">модел на НВО по БЕЛ за 2026/2027 г. (МОН)</a>;
+            <a href="https://www.mon.bg/nfs/2026/08/zapoved-org-prov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf" target="_blank" rel="noopener noreferrer">заповед за датите (МОН)</a>;
+            <a href="https://www.mon.bg/nfs/2024/06/nvo_bel-7klotgovori_19062024.pdf" target="_blank" rel="noopener noreferrer">тест и ключ от 2024 г. (МОН)</a>;
+            <a href="https://www.regalia6.com/ucRegalia/regalia_files/piz_7kl_2022/BEL/kriterii-prerazkaz.pdf" target="_blank" rel="noopener noreferrer">критерии за преразказа (копие в regalia6.com)</a>;
+            <a href="https://school32.com/wp-content/uploads/2026/01/3.-%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6-%D0%BA%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D1%80-2026-08-12-2025.pdf" target="_blank" rel="noopener noreferrer">инструктаж за квестора (копие в сайта на 32. СУ)</a>;
+            <a href="https://news.bg/education/bez-promyana-za-4-ti-i-7-mi-klas-mon-publikuva-modelite-za-nvo-za-tazi-uchebna-godina.html" target="_blank" rel="noopener noreferrer">„Без промяна за 4-ти и 7-ми клас“ (News.bg)</a>;
+            <a href="https://www.toest.bg/nvo-endgame/" target="_blank" rel="noopener noreferrer">средни резултати („Тоест“)</a>;
+            <a href="https://www.bta.bg/bg/news/lik/1149133-razkaz-ot-hristo-rayanov-sa-prerazkazvali-sedmoklasnitsite-na-izpita-po-bel-a-d" target="_blank" rel="noopener noreferrer">текстове за преразказ (БТА)</a>.
+        </p>
+
+        <h3 class="nvo-subject" id="nvo-math">Математика</h3>
+        <dl class="nvo-facts">
+            <div><dt>Дата</dt><dd><time datetime="2027-06-21T09:00">21 юни 2027</time><span>понеделник, 9:00 ч.</span></dd></div>
+            <div><dt>Задачи</dt><dd>24<span>21 с отговор и 3 с решение</span></dd></div>
+            <div><dt>Време</dt><dd>180 мин.<span>90 + 90 мин. в две части</span></dd></div>
+            <div><dt>Точки</dt><dd>100<span>65 от първата и 35 от втората част</span></dd></div>
+        </dl>
+        <p>Изпитът е само по математика, без задачи от други предмети, и е във формата от 2026 г. Трите задачи с пълно решение носят повече от една трета от точките (35).</p>
+
+        <details class="nvo-part" open>
+            <summary>Задачи и точки по математика</summary>
+            <div class="table-wrap">
+                <table class="exams-table nvo-tasks">
+                    <thead><tr><th scope="col">Задачи</th><th scope="col">Какво се иска</th><th scope="col">Точки</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">1–14</th><td>Избираем отговор: четири възможности, една вярна</td><td>35 <span class="hint">(по 2 или 3)</span></td></tr>
+                        <tr><th scope="row">15–21</th><td>Кратък свободен отговор: записва се само отговорът, без решение. Някои задачи имат подточки А) и Б)</td><td>30 <span class="hint">(по 4 или 5)</span></td></tr>
+                        <tr><th scope="row">22</th><td>Пълно решение: през 2026 г. – израз, неравенство и уравнение</td><td>12</td></tr>
+                        <tr><th scope="row">23</th><td>Пълно решение: през 2026 г. – текстова задача с части от цяло и уравнение</td><td>11</td></tr>
+                        <tr><th scope="row">24</th><td>Пълно решение: през 2026 г. – геометрична задача с доказателства</td><td>12</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="hint">Точките по задачи са от ключа за НВО 2026. Моделът за 2027 г. определя вида и броя на задачите и точките за двете части, но не и темите и точките на отделните задачи – те може да са други.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Как се пишат и оценяват решенията</summary>
+            <ul class="nvo-list">
+                <li>В първата част се оценява само отговорът. При задачите с кратък отговор непълният отговор може да донесе част от точките.</li>
+                <li>Във втората част се пише <strong>пълното решение</strong> с обосновки и чертежи, в свитъка за белова.</li>
+                <li>Всяко вярно и пълно решение получава всички точки, дори да е различно от примерното в ключа.</li>
+                <li>При непълно решение се дават точки за верните <strong>междинни резултати</strong>, затова си струва да се запише докъдето е стигнато.</li>
+                <li>Всеки получава <strong>лист с формули</strong>, който може да се ползва по време на изпита.</li>
+                <li>Ученик, който използва мобилен телефон или преписва от калкулатор, таблет или друго устройство, се отстранява от изпита.</li>
+            </ul>
+            <p class="hint">По модела за 2027 г., ключа за НВО 2026 и инструктажа за квесторите за 2025/2026 г.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Теми по математика</summary>
+            <p>Изпитът обхваща наученото от 5-ти до 7-ми клас включително:</p>
+            <div class="nvo-areas">
+                <div>
+                    <h4>Числа и алгебра</h4>
+                    <ul>
+                        <li>Естествени числа: кратни и делители, прости и съставни числа, признаци за делимост</li>
+                        <li>Рационални числа: действия, степенуване, свойства на равенствата и неравенствата</li>
+                        <li>Проценти – основни задачи</li>
+                        <li>Цели изрази, тъждествени изрази, формули за съкратено умножение</li>
+                        <li>Разлагане на многочлени на множители</li>
+                        <li>Линейни уравнения и уравнения, които се свеждат до линейни</li>
+                        <li>Модулни уравнения от вида |ax + b| = c</li>
+                        <li>Линейни неравенства с едно неизвестно</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Геометрия</h4>
+                    <ul>
+                        <li>Лице и периметър на равнинни фигури, многоъгълници</li>
+                        <li>Координатна система, разстояние от точка до права</li>
+                        <li>Ръбести тела: куб, правоъгълен паралелепипед, призма, пирамида</li>
+                        <li>Валчести тела: цилиндър, конус, сфера и кълбо</li>
+                        <li>Съседни и противоположни ъгли, перпендикулярни и успоредни прави</li>
+                        <li>Триъгълник: сбор на ъглите, външен ъгъл, неравенства между страни и ъгли</li>
+                        <li>Еднакви триъгълници, питагорови тройки числа</li>
+                        <li>Симетрала на отсечка и ъглополовяща на ъгъл</li>
+                        <li>Равнобедрен, равностранен и правоъгълен триъгълник; медиана към хипотенузата; ъгъл от 30°</li>
+                        <li>Успоредник, правоъгълник, ромб и квадрат</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Данни, вероятности и моделиране</h4>
+                    <ul>
+                        <li>Разчитане на диаграми и графики</li>
+                        <li>Множества и операции с тях</li>
+                        <li>Вероятност на случайно събитие</li>
+                        <li>Отношения и пропорции, права и обратна пропорционалност</li>
+                        <li>Средноаритметично</li>
+                        <li>Текстови задачи с изрази, линейни уравнения и неравенства</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Примерни задачи от модела</summary>
+            <ol class="nvo-steps">
+                <li>Петко може сам да подреди детската стая за 30 минути, а брат му Матей – за 45 минути. За колко минути двамата заедно ще подредят стаята?
+                    <details class="nvo-answer"><summary>Покажи отговора</summary><p>18 минути</p></details></li>
+                <li>На прожекция в киносалон зрителите заели 80% от местата, а 18 места останали свободни. Колко са всичките места?
+                    <details class="nvo-answer"><summary>Покажи отговора</summary><p>90 места</p></details></li>
+                <li>Ъглополовящите на ∠BAC и ∠ABC се пресичат в точка O, като ∠AOB = 105°. Намерете мярката на ∠ACB.
+                    <details class="nvo-answer"><summary>Покажи отговора</summary><p>30°</p></details></li>
+            </ol>
+            <p class="hint">Същите задачи бяха и на изпита през 2026 г. Според МОН примерите не са типови, така че задачите през 2027 г. може да са съвсем други.</p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Тестове по математика от предишни години</summary>
+            <p>За упражнение. Отговорите са в края на всеки файл. Тестовете от 2022, 2023 и 2024 г. са в по-стар формат, с повече задачи с избираем отговор.</p>
+            <div id="exams-math" class="table-wrap"></div>
+            <p class="hint" id="exams-math-note"></p>
+        </details>
+
+        <details class="nvo-part">
+            <summary>Резултати по математика от предишни години</summary>
+            <h4>Среден резултат по математика (от 100 точки)</h4>
+            <div class="table-wrap">
+                <table class="exams-table">
+                    <thead><tr><th scope="col">Година</th><th scope="col">България</th><th scope="col">Област Варна</th><th scope="col">Град Варна</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">2026</th><td>38,45</td><td>46,14</td><td>53,10</td></tr>
+                        <tr><th scope="row">2025</th><td>42,74</td><td>49,46</td><td>55,80</td></tr>
+                        <tr><th scope="row">2024</th><td>42,94</td><td>51,28</td><td>58,03</td></tr>
+                        <tr><th scope="row">2023</th><td>35,29</td><td>42,57</td><td>48,76</td></tr>
+                        <tr><th scope="row">2022</th><td>35,32</td><td>43,25</td><td>50,40</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="hint">Числата за Варна са изчислени за този сайт от <a href="https://data.egov.bg/data?sort=name&amp;order=asc&amp;tag%5B0%5D=3852" target="_blank" rel="noopener noreferrer">резултатите по училища на МОН</a> (<a href="https://github.com/ivandavidov/nvo/tree/main/data/mon" target="_blank" rel="noopener noreferrer">копие на файловете</a>) според броя на явилите се ученици. Не са официално обявени и може леко да се различават от други публикации.</p>
+            <p>Резултатите от различни години не са напълно сравними, защото форматът се променя. През 2024 г. задачите бяха 23, от които 20 с избираем отговор, а през 2026 г. – 24, от които 14 с избираем отговор. За упражнение в сегашния формат е най-подходящ <a href="https://bntnews.bg/f/news/o/1399/94b254cba26b68b32e1d54dff382c79a.pdf" target="_blank" rel="noopener noreferrer">тестът от 2026 г.</a></p>
+        </details>
+
+        <p class="hint nvo-sources">Източници за математиката:
+            <a href="https://www.mon.bg/nfs/2026/09/7-21092026.pdf" target="_blank" rel="noopener noreferrer">модел на НВО по математика за 2026/2027 г. (МОН)</a>;
+            <a href="https://bntnews.bg/f/news/o/1399/94b254cba26b68b32e1d54dff382c79a.pdf" target="_blank" rel="noopener noreferrer">тест и ключ от 2026 г. (МОН, копие в сайта на БНТ)</a>;
+            <a href="https://www.mon.bg/nfs/2024/06/nvo_math-7klotgovori_21062024.pdf" target="_blank" rel="noopener noreferrer">тест и ключ от 2024 г. (МОН)</a>;
+            <a href="https://www.mon.bg/nfs/2026/08/zapoved-org-prov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf" target="_blank" rel="noopener noreferrer">заповед за датите (МОН)</a>;
+            <a href="https://www.toest.bg/nvo-endgame/" target="_blank" rel="noopener noreferrer">средни резултати за страната („Тоест“)</a>.
+        </p>
+    </section>
+
+    <section id="chances" class="panel" aria-labelledby="chances-heading">
+        <h2 id="chances-heading">Къде да кандидатствам?</h2>
+        <p class="muted">
+            Въведи резултатите от НВО и оценките от свидетелството. Балът се изчислява за <strong>всяка паралелка</strong>
+            по нейната формула и се сравнява с минималния ѝ бал. Отметни паралелките, които те интересуват –
+            те влизат в „Моите желания“, където можеш да ги подредиш.
+            Още нямаш резултати? Въведи точките и оценките, които очакваш.
+        </p>
+        <p class="muted" id="chances-year"></p>
+
+        <form id="chances-form" class="calc-grid" novalidate>
+            <div class="field">
+                <label for="chances-bel">НВО – Български език и литература (0–100 т.)</label>
+                <input type="text" id="chances-bel" name="bel" inputmode="decimal" autocomplete="off" required placeholder="Напр. 90 или 88,5">
+            </div>
+            <div class="field">
+                <label for="chances-math">НВО – Математика (0–100 т.)</label>
+                <input type="text" id="chances-math" name="math" inputmode="decimal" autocomplete="off" required placeholder="Напр. 85 или 91,25">
+            </div>
+            <fieldset class="full grades-fieldset">
+                <legend>Оценки от свидетелството за основно образование</legend>
+                <div id="chances-grades" class="grades-grid"></div>
+                <p class="hint">
+                    Попълни оценките, които имаш. Паралелките, за които липсва нужна оценка, ще я посочат.
+                    Отличен = 50 т., Много добър = 39 т., Добър = 26 т., Среден = 15 т.
+                </p>
+            </fieldset>
+            <div class="calc-actions full">
+                <button type="submit" class="button button-primary">Покажи паралелките</button>
+                <button type="reset" class="button button-secondary">Изчисти</button>
+            </div>
+        </form>
+
+        <div id="chances-result" class="chances-result" role="status" aria-live="polite"></div>
+
+        <p class="hint">
+            Ориентир, а не официално изчисление: минималните балове се променят всяка година и зависят от кандидатите.
+            Не включва НВО по чужд език, изпит за способности и точки от олимпиади. Провери план-приема в РУО – Варна.
+        </p>
+    </section>
+
+    <section id="glossary" class="panel" aria-labelledby="glossary-heading">
+        <h2 id="glossary-heading">Речник</h2>
+        <dl class="glossary">
+            <div><dt>НВО</dt><dd>Национално външно оценяване – изпитите след 7-ми клас. За бала се броят тези по български език и литература (БЕЛ) и по математика, всеки до 100 точки.</dd></div>
+            <div><dt>Паралелка</dt><dd>Клас с определен профил или специалност. Кандидатства се за конкретна паралелка, а не за училището като цяло. В класирането и в този сайт една паралелка е един ред, но той може да включва няколко класа (например 52 места са 2 класа) или половин клас (13 места).</dd></div>
+            <div><dt>План-прием</dt><dd>Официалният списък за годината: паралелките във всяко училище, местата в тях и как се образува балът.</dd></div>
+            <div><dt>Минимален бал</dt><dd>Балът на последния приет в паралелката. Зависи от кандидатите и се променя всяка година.</dd></div>
+            <div><dt>Етап на класиране</dt><dd>Класирането е на няколко етапа. Местата, които останат свободни след един етап, се разпределят в следващия. Баловете тук са от първия.</dd></div>
+            <div><dt>Интензивен и разширен език</dt><dd>При интензивното изучаване чуждият език е с най-много часове в 8-ми клас. При разширеното часовете са повече от обичайните, но по-малко от интензивното.</dd></div>
+            <div><dt>Дуално обучение</dt><dd>Професионално обучение, при което част от времето е практика на реално работно място при работодател.</dd></div>
+            <div><dt>Изпит за способности</dt><dd>Допълнителен изпит, например по изобразително изкуство, музика или спорт, за паралелките, които го изискват.</dd></div>
+            <div><dt>РУО – Варна</dt><dd>Регионалното управление на образованието. То провежда класирането и публикува план-приема и резултатите за област Варна.</dd></div>
+            <div><dt>МОН</dt><dd>Министерството на образованието и науката. То определя датите на изпитите и на класирането.</dd></div>
+        </dl>
+    </section>
+
+    <section id="sources" class="panel" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Източници и актуалност</h2>
+        <p id="data-info" class="muted"></p>
+        <ul id="source-list" class="source-list"></ul>
+    </section>
+</main>
+
+<dialog id="school-dialog" class="school-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+        <h2 id="dialog-title"></h2>
+        <button type="button" class="dialog-close" id="dialog-close" aria-label="Затвори">&times;</button>
+    </div>
+    <div class="dialog-body" id="dialog-body"></div>
+</dialog>
+
+<footer class="site-footer">
+    <p><strong>Неофициален сайт.</strong> Информацията е с ориентировъчна цел. Условията за прием проверявай в официалния план-прием и класиранията на РУО – Варна и на сайтовете на училищата. <a href="#sources">Източници и актуалност</a></p>
+    <p>Анонимно и без бисквитки се броят посещенията, отворените училища, ползването на калкулаторите с избраното в тях училище или паралелка и отметнатите желания (<a href="https://www.goatcounter.com/" target="_blank" rel="noopener noreferrer">GoatCounter</a>). Въведените резултати, оценки и изчисленият бал не се изпращат никъде – остават само в този браузър.</p>
+    <p class="site-rights">© 2026 varna.gimnazii.eu. Текстовете, дизайнът и логото на сайта не може да се копират без разрешение. Снимките, логата на училищата, картата и шрифтът са на своите автори.</p>
+    <p class="site-version">Версия: <span id="site-version">тестова (cc63d3c)</span></p>
+</footer>
+</body>
+</html>

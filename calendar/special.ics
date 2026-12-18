@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Насочване по документи
+BEGIN:VEVENT
+UID:special-3398dff7@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ученици със специални образователни
+  потребности: документи за насочване в Р
+ ЦПППО
+DESCRIPTION:Това е отделен ред\, а не общото кла
+ сиране (чл. 95 от Наредба № 10). РЦПППО е Рег
+ ионалният център за подкрепа на процеса 
+ на приобщаващото образование.\nИзточник:
+  https://www.mon.bg/nfs/2026/08/zapoved-grafik2027-2028-31082026.pdf\nДа
+ тите може да се променят – провери на https
+ ://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ученици със специални образовател
+ ни потребности: документи за насочване в
+  РЦПППО
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:special-b244f9f8@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ученици с хронични заболявания или у
+ вреждания: документи за насочване в РУО
+DESCRIPTION:Отделен ред по чл. 95 от Наредба № 10 
+ – и за ученици от центрове за настаняван
+ е от семеен тип и от приемни семейства. П
+ ровери условията в РУО – Варна.\nИзточни
+ к: https://www.mon.bg/nfs/2026/08/zapoved-grafik2027-2028-31082026.pdf\n
+ Датите може да се променят – провери на h
+ ttps://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ученици с хронични заболявания ил
+ и увреждания: документи за насочване в Р
+ УО
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

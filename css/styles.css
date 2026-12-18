@@ -1,0 +1,797 @@
+/* ---------- Шрифт: Sofia Sans (SIL OFL, fonts/OFL.txt) ---------- */
+
+@font-face {
+    font-family: "Sofia Sans"; font-weight: 400 800; font-display: swap;
+    src: url("../fonts/sofia-sans-cyrillic.woff2") format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+    font-family: "Sofia Sans"; font-weight: 400 800; font-display: swap;
+    src: url("../fonts/sofia-sans-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- Основа ---------- */
+
+:root {
+    color-scheme: light;
+    --blue: #17477d;
+    --blue-strong: #10365f;
+    --blue-soft: #eaf2fb;
+    --on-blue: #fff;
+    --text: #1e293b;
+    --text-2: #475569;
+    --muted: #64748b;
+    --bg: #f1f5f9;
+    --surface: #fff;
+    --surface-2: #f6f9fd;
+    --border: #d5dee8;
+    --focus: #f59e0b;
+    --chart: #2563a6;
+
+    --ok-bg: #e7f5ec;   --ok: #166534;
+    --warn-bg: #fdf3dc; --warn: #8a5300;
+    --info-bg: #e8f0fb; --info: #1d4f8f;
+    --err-bg: #fdecec;  --err: #9b1c1c;
+
+    /* Цвят според вида училище – винаги заедно с икона и надпис */
+    --math: #1d4f9c;        --math-bg: #e5effc;
+    --language: #5636b8;    --language-bg: #eeeafc;
+    --vocational: #974200;  --vocational-bg: #fdeee0;
+    --secondary: #12663b;   --secondary-bg: #e3f4ea;
+    --specialized: #9c1f62; --specialized-bg: #fce8f2;
+
+    --map-land: #f3f1ea;    --map-water: #c5def2;   --map-park: #d3e8cd;
+    --map-road: #fff;       --map-road-main: #e3cf9f; --map-label: #475569;
+
+    --radius: 14px;
+    --shadow: 0 4px 16px rgb(15 23 42 / .08);
+    --shadow-hover: 0 10px 26px rgb(15 23 42 / .14);
+}
+
+/* data-theme се задава от скрипта в <head>: изборът на посетителя или темата на устройството. */
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --blue: #7cb1ec;
+    --blue-strong: #a3c8f2;
+    --blue-soft: #1d3656;
+    --on-blue: #0b1424;
+    --chart: #4a8ad0;
+    --text: #e2e8f0;
+    --text-2: #cbd5e1;
+    --muted: #94a3b8;
+    --bg: #0f172a;
+    --surface: #1a2536;
+    --surface-2: #152033;
+    --border: #334155;
+
+    --ok-bg: #11301f;   --ok: #86efac;
+    --warn-bg: #3a2a0c; --warn: #fcd34d;
+    --info-bg: #15294a; --info: #93c5fd;
+    --err-bg: #3b1616;  --err: #fca5a5;
+
+    --map-land: #243044;    --map-water: #10233f;   --map-park: #22402f;
+    --map-road: #3b4960;    --map-road-main: #5f5a45; --map-label: #cbd5e1;
+
+    --shadow: 0 4px 16px rgb(0 0 0 / .35);
+    --shadow-hover: 0 10px 26px rgb(0 0 0 / .5);
+
+    --math: #9cc5f7;        --math-bg: #1b3557;
+    --language: #c3b5fb;    --language-bg: #322a5c;
+    --vocational: #f8b98a;  --vocational-bg: #4a2b16;
+    --secondary: #8fdcb0;   --secondary-bg: #173d2a;
+    --specialized: #f3a6cf; --specialized-bg: #4b2039;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }   /* място за закаченото меню */
+
+body {
+    font-family: "Sofia Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+}
+
+body:has(dialog[open]) { overflow: hidden; }
+
+img { max-width: 100%; display: block; }
+button, input, select { font: inherit; color: inherit; }
+button, select { cursor: pointer; }
+a { color: var(--blue); }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+[hidden] { display: none !important; }
+
+.icon { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.2em; }
+
+.type-math        { --type: var(--math);        --type-bg: var(--math-bg); }
+.type-language    { --type: var(--language);    --type-bg: var(--language-bg); }
+.type-vocational  { --type: var(--vocational);  --type-bg: var(--vocational-bg); }
+.type-secondary   { --type: var(--secondary);   --type-bg: var(--secondary-bg); }
+.type-specialized { --type: var(--specialized); --type-bg: var(--specialized-bg); }
+
+.nowrap { white-space: nowrap; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -60px;
+    background: var(--surface);
+    color: var(--blue);
+    padding: 10px 14px;
+    border-radius: 8px;
+    z-index: 2000;
+    font-weight: bold;
+}
+.skip-link:focus { top: 12px; }
+
+.container {
+    width: min(1180px, 100% - 32px);
+    margin: 28px auto;
+}
+
+h2 { color: var(--blue); line-height: 1.3; margin-bottom: 12px; }
+.muted { color: var(--muted); }
+.hint { color: var(--muted); font-size: 13px; }
+
+/* ---------- Заглавна част ---------- */
+
+.site-header { background: linear-gradient(135deg, #17477d, #2563a6); color: #fff; padding: 44px 0 40px; }
+.site-header { position: relative; }
+.theme-toggle {
+    position: absolute; top: 10px; right: max(16px, 50% - 590px); display: inline-flex; align-items: center; gap: 6px;
+    border: 1px solid rgb(255 255 255 / .35); border-radius: 99px; background: none; color: #fff; padding: 4px 12px; font-size: 14px;
+}
+.theme-toggle { z-index: 1; background: #1c5291; }   /* плътен фон – зад него минава гирляндът */
+.theme-toggle:hover { background: #3a6ba3; }
+.theme-toggle:focus-visible { outline-color: #fff; }
+[data-theme="dark"] .icon-moon, :root:not([data-theme="dark"]) .icon-sun { display: none; }
+.hero { width: min(1180px, 100% - 32px); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px 48px; align-items: center; }
+.site-header h1 { font-size: clamp(28px, 4.4vw, 46px); line-height: 1.15; letter-spacing: -.01em; margin-bottom: 12px; text-wrap: balance; }
+.site-header p { max-width: 560px; font-size: clamp(16px, 1.6vw, 18px); opacity: .94; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.hero-button {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    color: #fff; border: 2px solid rgb(255 255 255 / .6); border-radius: 12px; padding: 12px 20px;
+    font-weight: bold; text-decoration: none; text-align: center; transition: background-color .15s;
+}
+.hero-button:hover { background: rgb(255 255 255 / .14); }
+.hero-button-primary { background: #fff; border-color: #fff; color: #17477d; }
+.hero-button-primary:hover { background: #dce9f8; }
+
+.countdown {
+    display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; border-radius: 16px; color: #fff; text-decoration: none;
+    background: rgb(255 255 255 / .12); border: 1px solid rgb(255 255 255 / .28); min-height: 150px;
+}
+.countdown:hover { background: rgb(255 255 255 / .18); }
+.countdown.is-loading { visibility: hidden; }
+.countdown-number { font-size: 56px; font-weight: 800; line-height: 1; }
+.countdown-text { display: flex; flex-direction: column; gap: 4px; }
+.countdown-label { font-weight: bold; line-height: 1.35; }
+.countdown-date { font-size: 14px; opacity: .92; }
+
+/* Менюто остава горе при скролване и всички връзки се виждат: под 1110px с къси надписи, на телефон – на два реда. */
+.site-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: center; gap: 4px; padding: 0 8px; background: #1d5596; box-shadow: 0 2px 8px rgb(0 0 0 / .18); }
+.site-nav-links { display: flex; gap: 6px; width: fit-content; min-width: 0; padding: 8px 4px; }
+.site-brand { flex: none; border-radius: 50%; }
+.site-brand img { display: block; width: 40px; height: 40px; transition: transform .15s; }
+.site-brand:hover img { transform: scale(1.08); }
+.site-brand:focus-visible { outline-color: #fff; outline-offset: 1px; }
+.nav-short { display: none; }
+.site-nav-links a { flex: none; color: #fff; text-decoration: none; background: rgb(255 255 255 / .14); padding: 6px 14px; border-radius: 999px; font-size: 15px; white-space: nowrap; }
+.site-nav-links a:hover { background: rgb(255 255 255 / .26); }
+.site-nav-links a[aria-current] { background: #fff; color: #17477d; font-weight: bold; }
+.site-nav-links a:focus-visible { outline-color: #fff; outline-offset: 1px; }
+
+/* ---------- Полета и бутони ---------- */
+
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field label, .field-label { font-weight: bold; font-size: 14px; }
+
+input, select {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+}
+input[type="range"] { padding: 0; border: 0; background: none; height: 32px; accent-color: var(--blue); cursor: pointer; }
+input:focus, select:focus { border-color: var(--blue); }
+[aria-invalid="true"] { border-color: var(--err); box-shadow: 0 0 0 1px var(--err); }
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color .15s, filter .15s;
+}
+.button-primary { background: var(--blue); color: var(--on-blue); }
+.button-primary:hover { background: var(--blue-strong); }
+.button-secondary { background: var(--blue-soft); color: var(--blue); }
+.button-secondary:hover { filter: brightness(.95); }
+
+.notice { padding: 14px 16px; border-radius: 10px; }
+.notice-error { background: var(--err-bg); color: var(--err); }
+.notice-info { background: var(--info-bg); color: var(--info); }
+
+/* ---------- Търсене и карти ---------- */
+
+.controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+    gap: 14px 24px;
+    margin-bottom: 16px;
+}
+
+.results-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 44px;   /* бутонът се появява само при избран филтър */
+    margin-bottom: 12px;
+}
+.results-line .button { flex: none; }
+
+.school-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.school-card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--type);
+    display: flex;
+    flex-direction: column;
+    transition: transform .18s, box-shadow .18s;
+}
+.school-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+.school-image, .image-placeholder {
+    width: 100%;
+    height: auto;   /* иначе атрибутът height="338" надделява над aspect-ratio */
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: var(--blue-soft);
+}
+/* Емблемата: върху снимката в картите и до името в прозореца. */
+.school-logo { width: 56px; height: 56px; flex: none; border-radius: 50%; background: #fff; }
+.school-card .school-logo { position: absolute; top: 10px; left: 10px; border: 2px solid #fff; box-shadow: 0 2px 8px rgb(0 0 0 / .35); }
+.image-placeholder {
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    text-align: center;
+    color: var(--blue);
+    font-weight: bold;
+}
+
+.school-content { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+.school-meta { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+.school-type { display: inline-flex; align-items: center; gap: 6px; color: var(--type); background: var(--type-bg); border-radius: 8px; padding: 3px 9px; font-size: 13px; font-weight: bold; min-width: 0; line-height: 1.3; }
+.school-facts { list-style: none; padding: 10px 0 0; margin: 0 0 14px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--text-2); }
+.school-facts li { display: inline-flex; align-items: center; gap: 6px; }
+.school-facts .icon { color: var(--type); }
+/* Балът стои върху снимката; на телефон (долу) е при текста. */
+@media (min-width: 601px) {
+    .school-card { position: relative; }
+    .school-card .badge { position: absolute; top: 10px; right: 10px; font-size: 14px; padding: 4px 11px; background: var(--surface); color: var(--text); box-shadow: 0 2px 8px rgb(0 0 0 / .3); }
+}
+.badge {
+    font-size: 12px;
+    font-weight: bold;
+    background: var(--blue-soft);
+    color: var(--blue);
+    border-radius: 99px;
+    padding: 2px 9px;
+    white-space: nowrap;
+}
+.school-card h3 { font-size: 18px; line-height: 1.35; margin-bottom: 8px; }
+.school-summary { color: var(--text-2); font-size: 14px; flex: 1; margin-bottom: 14px; }
+.school-address { display: flex; gap: 5px; align-items: flex-start; color: var(--muted); font-size: 13px; margin: -4px 0 8px; }
+.dialog-address { margin: 4px 0 12px; }
+.card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.empty-state {
+    grid-column: 1 / -1;
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 28px 18px;
+    text-align: center;
+    color: var(--muted);
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Панели (калкулатор, източници) ---------- */
+
+.panel {
+    margin-top: 36px;
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 24px;
+    scroll-margin-top: 16px;
+}
+.panel > .muted { margin-bottom: 18px; }
+
+.calc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+.full { grid-column: 1 / -1; }
+.calc-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+.calc-actions .button-primary { min-width: 180px; }
+
+.calc-result:not(:empty) {
+    margin: 18px 0 12px;
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+}
+.calc-result .notice { margin: 0; }
+.result-total { font-size: 22px; font-weight: 800; color: var(--blue); }
+.result-breakdown { color: var(--text-2); font-size: 14px; margin-top: 4px; }
+
+.verdict { margin-top: 14px; padding: 12px 14px; border-radius: 9px; }
+.verdict-label { font-weight: bold; display: block; margin-bottom: 2px; }
+.verdict-above  { background: var(--ok-bg);   color: var(--ok); }
+.verdict-edge   { background: var(--warn-bg); color: var(--warn); }
+.verdict-within { background: var(--info-bg); color: var(--info); }
+.verdict-below  { background: var(--err-bg);  color: var(--err); }
+
+.range-viz { margin-top: 14px; }
+.range-track { position: relative; height: 12px; border-radius: 99px; background: var(--border); }
+.range-band { position: absolute; inset-block: 0; border-radius: 99px; background: var(--blue); opacity: .55; }
+.range-marker {
+    position: absolute;
+    top: -5px;
+    width: 4px;
+    height: 22px;
+    border-radius: 2px;
+    background: var(--text);
+    transform: translateX(-50%);
+}
+.range-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 6px; }
+.range-caption { font-size: 13px; color: var(--text-2); margin-top: 4px; }
+
+.source-list { padding-left: 20px; }
+.source-list li + li { margin-top: 6px; }
+
+/* ---------- Прозорец с детайли ---------- */
+
+.school-dialog {
+    width: min(760px, 100% - 24px);
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 15px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 15px 45px rgb(0 0 0 / .3);
+}
+.school-dialog::backdrop { background: rgb(15 23 42 / .68); }
+
+.dialog-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px 20px 12px 24px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+.dialog-header h2 { margin: 0 auto 0 0; font-size: 22px; align-self: center; }
+.dialog-close {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--blue-soft);
+    font-size: 24px;
+    line-height: 1;
+}
+
+.dialog-body { padding: 16px 24px 24px; }
+.dialog-body .school-image, .dialog-body .image-placeholder { aspect-ratio: 16 / 9; border-radius: 10px; margin-bottom: 16px; }
+.dialog-body .image-credit { font-size: 12px; color: var(--muted); margin: -10px 0 14px; }
+.dialog-body .image-credit a { color: inherit; }
+
+.highlights { display: grid; grid-template-columns: minmax(180px, .85fr) minmax(0, 1.4fr); gap: 14px; margin: 16px 0; }
+.score-card, .specialty-card { border-radius: 12px; padding: 16px; min-width: 0; }
+.score-card { background: linear-gradient(145deg, #17477d, #2563a6); color: #fff; }
+.score-card .label { font-size: 13px; opacity: .9; }
+.score-card .value { font-size: clamp(24px, 4vw, 34px); font-weight: 800; line-height: 1.2; margin: 4px 0; }
+.score-card .caption { font-size: 12px; opacity: .88; }
+.specialty-card { background: var(--surface-2); border: 1px solid var(--border); }
+.specialty-card h3 { color: var(--blue); font-size: 16px; margin-bottom: 6px; }
+.specialty-card ul { padding-left: 20px; color: var(--text-2); }
+
+.detail { margin: 14px 0; }
+.detail h3 { color: var(--blue); font-size: 16px; margin-bottom: 4px; }
+.detail p { color: var(--text-2); }
+.dialog-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 6px 0; }
+.class-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.class-table th, .class-table td { padding: 8px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--border); }
+.class-table thead th { border-top: 0; background: var(--surface-2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+.class-table tbody th { font-weight: normal; color: var(--text-2); }
+.class-places { display: block; font-size: 13px; color: var(--text); margin-top: 2px; }
+.class-formula { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.class-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.class-table tbody td.num:first-of-type { font-weight: bold; color: var(--text); }
+
+/* ---------- Къде да кандидатствам? ---------- */
+
+.grades-fieldset { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin: 0; min-width: 0; }
+.grades-fieldset legend { font-weight: bold; padding: 0 6px; }
+.grades-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px 14px; }
+.grades-grid label { font-size: 13px; }
+.chances-result:not(:empty) { margin-top: 18px; }
+.chances-summary { font-weight: bold; margin-bottom: 10px; }
+.chances-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.chances-filters select { max-width: 100%; }
+.chip-group { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+    border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+    border-radius: 99px; padding: 5px 12px; font: inherit; font-size: 14px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px;
+}
+.chip .icon { color: var(--type); }
+.chip[aria-pressed="true"] .icon { color: inherit; }
+.chip[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--surface); font-weight: bold; }
+
+.chance-list { list-style: none; padding: 0; margin: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+.chance { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 12px; align-items: start; padding: 10px 12px; border-top: 1px solid var(--border); }
+.chance:first-child { border-top: 0; }
+.chance input[type="checkbox"] { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--blue); }
+.chance-main { min-width: 0; }
+.chance-class { display: block; font-weight: bold; }
+.chance-detail, .chance-history { font-size: 13px; color: var(--muted); margin: 2px 0 0; }
+.chance-history { font-style: italic; }
+.link-button { background: none; border: 0; padding: 0; font: inherit; font-size: 14px; color: var(--blue); text-decoration: underline; cursor: pointer; text-align: left; }
+
+.level-badge { font-size: 12px; font-weight: bold; border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+.level-above { background: var(--ok-bg); color: var(--ok); }
+.level-edge { background: var(--warn-bg); color: var(--warn); }
+.level-below { background: var(--err-bg); color: var(--err); }
+.level-missing, .level-unknown, .level-aptitude { background: var(--info-bg); color: var(--info); }
+
+.wishes { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; }
+.wishes h3 { margin: 0 0 4px; font-size: 16px; }
+.wish-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.wish-num { font-weight: bold; color: var(--blue); min-width: 22px; flex-shrink: 0; }
+.wish { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--border); }
+.wish:first-child { border-top: 0; }
+.wish-text { min-width: 0; flex: 1; }
+.wish-class { display: block; font-weight: bold; font-size: 14px; }
+.wish-school { display: block; font-size: 13px; color: var(--muted); }
+.wish-tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.icon-button {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 15px; cursor: pointer;
+}
+.icon-button:disabled { opacity: .35; cursor: default; }
+
+@media (max-width: 600px) {
+    .chance { grid-template-columns: auto 1fr; }
+    .chance .level-badge { grid-column: 2; justify-self: start; }
+    .wish { flex-wrap: wrap; }
+    .wish-text { flex-basis: calc(100% - 32px); }
+    .wish-tools { width: 100%; justify-content: flex-end; }
+}
+
+/* Минимален бал по години */
+.year-chart { margin: 10px 0 12px; }
+.year-chart figcaption { margin-top: 6px; }
+.year-plot { --plot: 180px; --pad: 22px; position: relative; }   /* --pad: място за числата над и под лентите */
+.year-axis { position: absolute; top: var(--pad); left: 34px; right: 0; height: var(--plot); }
+.year-tick { position: absolute; left: 0; right: 0; border-top: 1px solid var(--border); }
+.year-tick span { position: absolute; right: 100%; top: -9px; margin-right: 8px; font-size: 12px; line-height: 18px; color: var(--muted); }
+.year-columns { position: relative; list-style: none; padding: 0 0 0 34px; display: flex; }
+.year-columns li { position: relative; flex: 1; min-width: 0; text-align: center; }
+.year-column { position: relative; height: var(--plot); margin: var(--pad) 0; }
+.year-bar { position: absolute; left: 50%; width: 22px; margin-left: -11px; border-radius: 4px; background: var(--chart); }
+.year-bar.is-single { width: 12px; height: 12px !important; margin: 0 0 -6px -6px; border-radius: 50%; }
+.year-max, .year-min {
+    position: absolute; left: 50%; transform: translateX(-50%); padding: 0 3px; border-radius: 4px;
+    background: var(--surface); color: var(--text); font-size: 12px; line-height: 18px;
+}
+.year-max { bottom: calc(100% + 2px); }
+.year-min { top: calc(100% + 2px); }
+.year-columns .year { display: block; font-size: 13px; color: var(--muted); }
+.year-columns .is-current :is(.year, .year-max, .year-min) { font-weight: bold; color: var(--text); }
+.year-classes { margin: 6px 0; }
+.year-classes summary { cursor: pointer; font-weight: bold; color: var(--text-2); padding: 4px 0; }
+.year-classes .hint { margin: 4px 0 8px; }
+
+/* ---------- Долна част ---------- */
+
+.site-footer { text-align: center; color: var(--muted); padding: 10px 16px 36px; font-size: 13px; }
+.site-footer p { max-width: 760px; margin: 0 auto; }
+
+/* ---------- Малки екрани ---------- */
+
+@media (max-width: 1110px) {
+    .nav-long { display: none; }
+    .nav-short { display: inline; }
+}
+@media (max-width: 860px) {
+    html { scroll-padding-top: 92px; }
+    /* Два реда по 4: невидимият елемент между тях пренася реда, а бутоните си делят ширината. */
+    .site-nav-links { flex-wrap: wrap; gap: 3px 5px; flex: 0 1 620px; width: auto; padding: 7px 0; }
+    .site-nav { gap: 7px; }
+    .site-nav-links::after { content: ""; order: 1; flex-basis: 100%; }
+    .site-nav-links a { flex: 1 1 auto; padding: 5px 4px; font-size: clamp(12px, 3.5vw, 14px); text-align: center; }
+    .site-nav-links a:nth-child(n+5) { order: 2; }
+    .site-nav-links a[aria-current] { font-weight: 600; }
+}
+
+@media (max-width: 760px) {
+    .controls { grid-template-columns: minmax(0, 1fr); }
+    .site-header { padding: 26px 0 24px; }
+    .hero { grid-template-columns: minmax(0, 1fr); }
+    .countdown { flex-direction: row; align-items: center; gap: 16px; padding: 12px 16px; min-height: 84px; }
+    .countdown-number { font-size: 40px; }
+    .countdown-text { gap: 0; }
+}
+
+@media (max-width: 600px) {
+    .container { width: calc(100% - 22px); margin: 20px auto; }
+    .calc-grid, .highlights { grid-template-columns: 1fr; }
+    .hero-button { flex: 1 1 100%; }
+    .theme-toggle { top: 8px; right: 10px; padding: 8px; }
+    .theme-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* остава за екранните четци */
+
+    /* Компактни карти: малка снимка вляво, а цялата карта отваря подробностите (там са описанието, адресът и сайтът). */
+    .school-grid { grid-template-columns: 1fr; gap: 10px; }
+    .school-card { position: relative; flex-direction: row; min-height: 92px; border-top: 0; border-left: 4px solid var(--type); }
+    .school-card .school-image, .school-card .image-placeholder { width: 112px; flex: none; height: auto; aspect-ratio: auto; align-self: stretch; }
+    .school-card .school-image { height: 0; min-height: 100%; }
+    .school-card .image-placeholder { font-size: 11px; padding: 6px; overflow: hidden; }
+    .school-card .school-logo { width: 44px; height: 44px; top: auto; bottom: 6px; left: 6px; pointer-events: none; }
+    .dialog-header .school-logo { width: 44px; height: 44px; }
+    .school-content { padding: 10px 30px 10px 12px; justify-content: center; min-width: 0; }
+    .school-card h3 { order: -1; font-size: 16px; line-height: 1.3; margin-bottom: 6px; }
+    .school-meta { margin-bottom: 0; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 4px 8px; }
+    .school-meta .badge { order: -1; }
+    .school-type { padding: 2px 8px; }
+    .school-card :is(.school-summary, .school-address, .school-facts, .button-secondary) { display: none; }
+    .school-card .button-primary { position: absolute; inset: 0; background: none; border-radius: var(--radius); font-size: 0; }
+    .school-card .button-primary:focus-visible { outline-offset: -3px; }
+    .school-card::after { content: "›" / ""; position: absolute; right: 12px; top: 50%; translate: 0 -55%; font-size: 24px; color: var(--muted); pointer-events: none; }
+    .panel { padding: 19px 15px; }
+    .calc-actions .button { flex: 1; }
+    .results-line { flex-direction: column; align-items: flex-start; }
+    .dialog-header { padding: 14px 14px 10px 17px; }
+    .dialog-body { padding: 14px 17px 20px; }
+}
+
+/* ---------- Коледна украса ---------- */
+/* Гирлянда по горния ръб на заглавната част и шапка върху логото, от 1 декември до 6 януари (js/festive.js). */
+
+.top-garland {
+    position: absolute; top: 0; left: 0; right: 0; height: 46px;
+    background: url("../img/top-garland.svg") repeat-x center top / 160px 46px;
+    pointer-events: none;
+}
+.site-brand { position: relative; }
+.santa-hat {
+    position: absolute; top: -13px; left: -7px; width: 30px; height: 25px; z-index: 1; pointer-events: none;
+    background: url("../img/santa-hat.svg") no-repeat center / contain; transform: rotate(-16deg);
+}
+@media print { .top-garland, .santa-hat { display: none !important; } }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; }
+    .school-card:hover { transform: none; }
+}
+
+/* ---------- Как се кандидатства ---------- */
+
+.steps { list-style: none; counter-reset: step; margin: 0 0 14px; padding: 0; }
+.steps > li { counter-increment: step; position: relative; padding: 0 0 20px 50px; }
+.steps > li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); font-weight: bold; display: grid; place-items: center; }
+.steps > li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 40px; bottom: 6px; width: 2px; background: var(--border); }
+.steps h4 { font-size: 17px; line-height: 1.3; margin: 0; padding-top: 5px; }
+.steps p { margin: 4px 0 0; }
+.steps .step-date { margin-top: 2px; font-size: 14px; font-weight: bold; color: var(--blue); }
+.steps .table-wrap { margin-top: 8px; }
+.steps tbody tr:last-child > * { border-bottom: 0; }
+.apply-docs { background: var(--surface-2); border-radius: 10px; padding: 14px 16px; margin: 16px 0 26px; }
+.apply-docs h4 { margin: 0 0 6px; }
+.apply-docs ul { margin: 0 0 8px; padding-left: 22px; }
+.faq-group { margin: 22px 0 8px; font-size: 14px; color: var(--text-2); }
+.faq-group + .nvo-part { margin-top: 0; }
+#faq ~ .nvo-part summary { font-size: 16px; }
+
+/* ---------- Важни дати ---------- */
+
+.dates-next { margin: 12px 0; }
+.dates-filters { margin-bottom: 14px; }
+.history-compare h3 { font-size: 16px; margin: 18px 0 6px; }
+.history-above { color: var(--ok); font-weight: bold; }
+.history-edge { color: var(--warn); font-weight: bold; }
+.history-below { color: var(--err); font-weight: bold; }
+.history-within { color: var(--info); font-weight: bold; }
+.exams-table { width: 100%; border-collapse: collapse; }
+.exams-table th, .exams-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border, #ddd); vertical-align: top; }
+.exams-table thead th { font-size: 14px; }
+.exams-table .hint { font-weight: normal; }
+.dates-month h3 { font-size: 16px; margin: 18px 0 8px; text-transform: capitalize; }
+.calendar-add { margin: 0 0 6px; }
+.calendar-add .button { display: inline-flex; align-items: center; gap: 8px; }
+.calendar-add .hint { margin-top: 6px; }
+
+/* Времева линия: черта отляво и точка за всяко събитие (минало – плътна сива, следващо – голяма). */
+.event-list { list-style: none; padding: 0; margin: 0; }
+.event { --dot: var(--border); position: relative; display: grid; grid-template-columns: 11em 1fr auto; gap: 4px 14px; padding: 10px 10px 10px 32px; border-radius: 10px; }
+.event::before { content: ""; position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background: var(--border); }
+.event::after { content: ""; position: absolute; left: 6px; top: 16px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--dot); }
+.event-left { display: block; font-size: 13px; font-weight: normal; color: var(--text-2); }
+.event-add { align-self: start; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px; color: var(--blue); font-size: 17px; }
+.event-add:hover { background: var(--blue-soft); }
+.event-date { font-weight: bold; font-variant-numeric: tabular-nums; }
+.event-title { margin: 0; }
+.event-meta { margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.event-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.event-tag, .event-status { font-size: 12px; border-radius: 99px; padding: 2px 9px; }
+.event-status { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+.tag-nvo { background: var(--info-bg); color: var(--info); }
+.tag-aptitude { background: var(--warn-bg); color: var(--warn); }
+.tag-admission { background: var(--ok-bg); color: var(--ok); }
+.tag-special { background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border); }
+.event-nvo { --dot: var(--info); }
+.event-aptitude { --dot: var(--warn); }
+.event-admission { --dot: var(--ok); }
+.event-past > * { opacity: .6; }
+.event-past::after { background: var(--border); border-color: var(--border); }
+.event-next, .event-now { background: var(--blue-soft); }
+:is(.event-next, .event-now)::after { left: 3px; top: 13px; width: 18px; height: 18px; background: var(--dot); border-color: var(--surface); box-shadow: 0 0 0 2px var(--dot); }
+@media (max-width: 600px) {
+    .event { grid-template-columns: minmax(0, 1fr) auto; }
+    .event-date, .event-body { grid-column: 1; }
+    .event-add { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+/* ---------- Версия и тестова среда ---------- */
+
+.site-footer .site-rights { margin-top: 8px; }
+.site-footer .site-version { margin-top: 8px; font-size: 12px; }
+.staging-banner {
+    background: var(--warn-bg); color: var(--warn); border-bottom: 2px solid var(--warn);
+    text-align: center; font-size: 14px; font-weight: bold; padding: 8px 16px;
+}
+.staging-banner a { color: inherit; }
+
+/* НВО: какво се изисква */
+.nvo-subject { font-size: 20px; margin: 4px 0 12px; }
+.nvo-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
+.nvo-facts > div { background: var(--blue-soft); border-radius: 10px; padding: 12px 14px; }
+.nvo-facts dt { font-size: 13px; color: var(--text-2); }
+.nvo-facts dd { margin: 2px 0 0; font-size: 20px; font-weight: bold; line-height: 1.25; color: var(--blue); }
+.nvo-facts dd span { display: block; margin-top: 3px; font-size: 13px; font-weight: normal; color: var(--text-2); }
+.nvo-part { border-top: 1px solid var(--border); margin-top: 14px; padding-top: 4px; }
+.nvo-part + .nvo-part { margin-top: 4px; }
+.nvo-part summary { cursor: pointer; padding: 10px 0; font-size: 17px; font-weight: bold; color: var(--blue); }
+.nvo-part[open] { padding-bottom: 12px; }
+.nvo-part > :is(p, .table-wrap, ul, ol) { margin: 0 0 10px; }
+.nvo-part h4 { margin: 14px 0 6px; }
+.nvo-part :is(ol, ul) { padding-left: 24px; }
+.nvo-part li { margin-bottom: 6px; }
+.nvo-part .exams-table td:last-child { font-variant-numeric: tabular-nums; }
+.nvo-part .exams-table th[scope="row"] { white-space: nowrap; }
+.nvo-part tbody tr:last-child > * { border-bottom: 0; }
+.nvo-group > * { background: var(--surface-2); font-weight: bold; }
+.nvo-topics { columns: 2 320px; column-gap: 32px; }
+.nvo-topics li { break-inside: avoid; }
+.nvo-works { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px 28px; margin: 0 0 12px; }
+.nvo-works dt { font-weight: bold; }
+.nvo-works dd { margin: 3px 0 0; color: var(--text-2); }
+.nvo-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+#nvo-math { margin-top: 34px; }
+.nvo-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 4px 28px; }
+.nvo-part .nvo-answer { margin-top: 2px; }
+.nvo-part .nvo-answer summary { width: fit-content; padding: 4px 0; font-size: 14px; }
+.nvo-part .nvo-answer p { margin: 0; font-weight: bold; }
+.nvo-sources { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 12px; }
+@media (max-width: 760px) {
+    .nvo-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .nvo-facts > div { padding: 10px; }
+    .nvo-facts dd { font-size: 17px; }
+    .nvo-part .exams-table :is(th, td) { padding: 8px 7px; }
+    .nvo-tasks td { overflow-wrap: anywhere; hyphens: auto; }
+    .nvo-part .exams-table td:last-child { min-width: 3.4em; }
+}
+
+/* Речник */
+.glossary { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px 28px; margin: 0; }
+.glossary dt { font-weight: bold; color: var(--blue); }
+.glossary dd { margin: 2px 0 0; color: var(--text-2); font-size: 14px; }
+#schools-year { margin-bottom: 14px; }
+
+/* Частни училища */
+#private .notice { margin-bottom: 18px; }
+.private-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 16px; margin-bottom: 14px; }
+.private-card { display: flex; flex-direction: column; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.private-card :is(.school-image, .image-placeholder) { width: calc(100% + 32px); max-width: none; margin: -16px -16px 0; border-radius: 11px 11px 0 0; border-bottom: 1px solid var(--border); }
+.private-card .image-credit { font-size: 12px; color: var(--muted); margin: 5px 0 10px; }
+.private-card .image-credit a { color: inherit; }
+.private-card h3 { font-size: 18px; line-height: 1.35; margin: 2px 0 8px; }
+.private-kind { color: var(--muted); font-size: 13px; font-weight: bold; }
+.private-programs { padding-left: 18px; margin-bottom: 12px; font-size: 15px; }
+.private-details { list-style: none; padding: 12px 0 0; border-top: 1px solid var(--border); margin-bottom: 12px; flex: 1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--text-2); }
+.private-details li { display: flex; gap: 9px; align-items: flex-start; }
+.private-details .icon { margin-top: 3px; color: var(--blue); }
+.private-card .card-actions { margin-top: 10px; }
+
+/* Спрайтът с иконите не заема място (без style="" заради Content-Security-Policy) */
+.icon-sprite { position: absolute; }
+
+/* ---------- Карта на училищата ---------- */
+
+.view-switch { margin-bottom: 14px; }
+.school-map { scroll-margin-top: 70px; }
+.map-box {
+    position: relative; overflow: hidden; margin: 12px 0; min-height: 200px;
+    border: 1px solid var(--border); border-radius: var(--radius); background: var(--map-land);
+}
+.map-base, .map-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map-lines { pointer-events: none; }
+.map-lines line { stroke: var(--text-2); stroke-width: 1.5; }
+.map-lines circle { fill: var(--text-2); }
+.map-water { fill: var(--map-water); }
+.map-land { fill: var(--map-land); }
+.map-park { fill: var(--map-park); }
+.map-road { fill: none; stroke: var(--map-road); stroke-linejoin: round; stroke-linecap: round; }
+.map-road-main { stroke: var(--map-road-main); }
+.map-label { text-anchor: middle; fill: var(--map-label); font-weight: 600; paint-order: stroke; stroke: var(--map-land); stroke-linejoin: round; }
+.map-label-water { stroke: var(--map-water); fill: var(--blue); font-style: italic; font-weight: 400; }
+.map-label-park { stroke: var(--map-park); font-weight: 400; }
+.map-pin {
+    position: absolute; padding: 0; transform: translate(-50%, -50%);
+    display: grid; place-items: center; border-radius: 50%; cursor: pointer;
+    border: 2px solid var(--surface); background: var(--type); color: var(--surface); box-shadow: 0 1px 4px rgb(0 0 0 / .4);
+}
+.map-pin .icon { width: 55%; height: 55%; margin: 0; }
+.map-pin:hover, .map-pin:focus-visible { z-index: 1; transform: translate(-50%, -50%) scale(1.2); }
+.map-pin[aria-pressed="true"] { z-index: 2; outline: 3px solid var(--focus); transform: translate(-50%, -50%) scale(1.2); }
+.map-selected {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    min-height: 60px; padding: 14px 16px; margin-bottom: 10px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+}
+.map-selected p { margin: 0; }
+.map-selected h3 { margin: 0 0 6px; font-size: 18px; }
+.map-selected-text { flex: 1 1 260px; min-width: 0; }
+.map-selected .school-meta { justify-content: flex-start; flex-wrap: wrap; }
+.map-layout { margin: 12px 0; }
+.map-layout .map-box { margin: 0 0 12px; }
+/* На широк екран избраното училище е до картата, за да се виждат заедно. */
+@media (min-width: 900px) {
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; align-items: start; }
+    .map-layout .map-box { margin: 0; }
+    .map-selected-text { flex-basis: 100%; }
+}

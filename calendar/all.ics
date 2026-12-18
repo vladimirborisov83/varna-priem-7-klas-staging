@@ -1,0 +1,524 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Важни дати за приема през 2027 г.
+BEGIN:VEVENT
+UID:nvo-11861457@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270218
+SUMMARY:Заявление за НВО по чужд език (по жел
+ ание) – в училището
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за НВО по чужд език (по ж
+ елание) – в училището
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:special-3398dff7@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ученици със специални образователни
+  потребности: документи за насочване в Р
+ ЦПППО
+DESCRIPTION:Това е отделен ред\, а не общото кла
+ сиране (чл. 95 от Наредба № 10). РЦПППО е Рег
+ ионалният център за подкрепа на процеса 
+ на приобщаващото образование.\nИзточник:
+  https://www.mon.bg/nfs/2026/08/zapoved-grafik2027-2028-31082026.pdf\nДа
+ тите може да се променят – провери на https
+ ://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ученици със специални образовател
+ ни потребности: документи за насочване в
+  РЦПППО
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:special-b244f9f8@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ученици с хронични заболявания или у
+ вреждания: документи за насочване в РУО
+DESCRIPTION:Отделен ред по чл. 95 от Наредба № 10 
+ – и за ученици от центрове за настаняван
+ е от семеен тип и от приемни семейства. П
+ ровери условията в РУО – Варна.\nИзточни
+ к: https://www.mon.bg/nfs/2026/08/zapoved-grafik2027-2028-31082026.pdf\n
+ Датите може да се променят – провери на h
+ ttps://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ученици с хронични заболявания ил
+ и увреждания: документи за насочване в Р
+ УО
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-03b7884b@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270529
+SUMMARY:Заявление за изпит за проверка на сп
+ особностите
+DESCRIPTION:Само за паралелки с изпит по изобр
+ азително изкуство\, музика или спорт.\nИз
+ точник: https://www.mon.bg/nfs/2026/08/1-ministar_zapoved_competitio
+ ns-31082026.pdf\nДатите може да се променят – пр
+ овери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за изпит за проверка на 
+ способностите
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-2d49819d@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Разпределение по училища и зали и сл
+ ужебни бележки за изпитите за способнос
+ ти (до 11 юни 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Разпределение по училища и зали и 
+ служебни бележки за изпитите за способн
+ ости (до 11 юни 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvo-938436ca@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Служебна бележка за НВО – от училище
+ то (до 14 юни 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Служебна бележка за НВО – от учили
+ щето (до 14 юни 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvo-2a86997f@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART:20270618T060000Z
+SUMMARY:НВО по български език и литература
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:НВО по български език и литература
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvo-336ba94b@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART:20270621T060000Z
+SUMMARY:НВО по математика
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:НВО по математика
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvo-ee6bcd3e@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART:20270622T060000Z
+SUMMARY:НВО по чужд език (по желание)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:НВО по чужд език (по желание)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-75d45415@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Изпит за способности: изобразително 
+ изкуство
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: изобразител
+ но изкуство
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-f844dcb0@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Изпит за способности: музика
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: музика
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-1aa3d5e9@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Изпит за способности: физическо възп
+ итание и спорт\; музика и физическо възпи
+ тание и спорт
+DESCRIPTION:Провежда се на 25.06. и на 28.06. – точна
+ та дата и часът се обявяват от училището 
+ до три дни преди изпита.\nИзточник: https://www
+ .mon.bg/nfs/2026/08/1-ministar_zapoved_competitions-31082026.pdf\nДати
+ те може да се променят – провери на https://v
+ arna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: физическо въ
+ зпитание и спорт\; музика и физическо въз
+ питание и спорт
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvo-321c4d9f@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Резултати от НВО (до 2 юли 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-org-pr
+ ov-nvo-iv-vii-x-klas-2026-2027-31082026.pdf\nДатите може да с
+ е променят – провери на https://varna.gimnazii.eu/#dat
+ es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от НВО (до 2 юли 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-e68c2daf@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Резултати от изпитите за проверка на
+  способностите (до 2 юли 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от изпитите за проверка 
+ на способностите (до 2 юли 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-d195dc50@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270713
+SUMMARY:Подаване на заявление за участие в к
+ ласирането (държавен план-прием)
+DESCRIPTION:В заявлението желанията се подреж
+ дат по приоритет.\nИзточник: https://www.mon.bg/nfs/
+ 2026/08/zapoved-grafik2027-2028-31082026.pdf\nДатите може да 
+ се променят – провери на https://varna.gimnazii.eu/#d
+ ates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Подаване на заявление за участие в
+  класирането (държавен план-прием)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-9e61438e@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Резултати от 1. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 1. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-17a0eee0@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270720
+SUMMARY:Записване на класираните или заявле
+ ние за 2. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните или заяв
+ ление за 2. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-d3aeda75@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Резултати от 2. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 2. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-3108d8ed@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
+SUMMARY:Записване на класираните на 2. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 2. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-8fbab5bf@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Свободни места за 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свободни места за 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-e6338e3e@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:Заявление за 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-a4a93ee4@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Резултати от 3. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 3. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-ae2f780a@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Записване на класираните на 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-7b0d5262@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Свободни места за 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свободни места за 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-603211b3@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Заявление за 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-5c2c1ef3@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Резултати от 4. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 4. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-c0d941a7@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270810
+SUMMARY:Записване на класираните на 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-055e45b9@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Обявяване на свободните места след 4.
+  етап (до 17 август 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Обявяване на свободните места сле
+ д 4. етап (до 17 август 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-fd58d654@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Попълване на свободните места – по р
+ ед\, определен от директора на училището 
+ (до 10 септември 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Попълване на свободните места – п
+ о ред\, определен от директора на училище
+ то (до 10 септември 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

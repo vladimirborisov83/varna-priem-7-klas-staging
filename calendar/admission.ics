@@ -1,0 +1,259 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Прием в VIII клас
+BEGIN:VEVENT
+UID:admission-d195dc50@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270713
+SUMMARY:Подаване на заявление за участие в к
+ ласирането (държавен план-прием)
+DESCRIPTION:В заявлението желанията се подреж
+ дат по приоритет.\nИзточник: https://www.mon.bg/nfs/
+ 2026/08/zapoved-grafik2027-2028-31082026.pdf\nДатите може да 
+ се променят – провери на https://varna.gimnazii.eu/#d
+ ates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Подаване на заявление за участие в
+  класирането (държавен план-прием)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-9e61438e@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Резултати от 1. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 1. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-17a0eee0@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270720
+SUMMARY:Записване на класираните или заявле
+ ние за 2. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните или заяв
+ ление за 2. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-d3aeda75@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Резултати от 2. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 2. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-3108d8ed@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
+SUMMARY:Записване на класираните на 2. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 2. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-8fbab5bf@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Свободни места за 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свободни места за 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-e6338e3e@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:Заявление за 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-a4a93ee4@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Резултати от 3. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 3. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-ae2f780a@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Записване на класираните на 3. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 3. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-7b0d5262@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Свободни места за 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свободни места за 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-603211b3@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Заявление за 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-5c2c1ef3@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Резултати от 4. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 4. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-c0d941a7@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270810
+SUMMARY:Записване на класираните на 4. етап
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Записване на класираните на 4. етап
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-055e45b9@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Обявяване на свободните места след 4.
+  етап (до 17 август 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Обявяване на свободните места сле
+ д 4. етап (до 17 август 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:admission-fd58d654@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Попълване на свободните места – по р
+ ед\, определен от директора на училището 
+ (до 10 септември 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Попълване на свободните места – п
+ о ред\, определен от директора на училище
+ то (до 10 септември 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

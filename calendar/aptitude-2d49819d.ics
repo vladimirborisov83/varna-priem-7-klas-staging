@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Разпределение по училища и зали и 
+ служебни бележки за изпитите за способн
+ ости
+BEGIN:VEVENT
+UID:aptitude-2d49819d@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Разпределение по училища и зали и сл
+ ужебни бележки за изпитите за способнос
+ ти (до 11 юни 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Разпределение по училища и зали и 
+ служебни бележки за изпитите за способн
+ ости (до 11 юни 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

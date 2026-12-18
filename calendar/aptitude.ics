@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Изпит за способности
+BEGIN:VEVENT
+UID:aptitude-03b7884b@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270529
+SUMMARY:Заявление за изпит за проверка на сп
+ особностите
+DESCRIPTION:Само за паралелки с изпит по изобр
+ азително изкуство\, музика или спорт.\nИз
+ точник: https://www.mon.bg/nfs/2026/08/1-ministar_zapoved_competitio
+ ns-31082026.pdf\nДатите може да се променят – пр
+ овери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Заявление за изпит за проверка на 
+ способностите
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-2d49819d@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Разпределение по училища и зали и сл
+ ужебни бележки за изпитите за способнос
+ ти (до 11 юни 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Разпределение по училища и зали и 
+ служебни бележки за изпитите за способн
+ ости (до 11 юни 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-75d45415@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Изпит за способности: изобразително 
+ изкуство
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: изобразител
+ но изкуство
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-f844dcb0@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Изпит за способности: музика
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: музика
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-1aa3d5e9@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Изпит за способности: физическо възп
+ итание и спорт\; музика и физическо възпи
+ тание и спорт
+DESCRIPTION:Провежда се на 25.06. и на 28.06. – точна
+ та дата и часът се обявяват от училището 
+ до три дни преди изпита.\nИзточник: https://www
+ .mon.bg/nfs/2026/08/1-ministar_zapoved_competitions-31082026.pdf\nДати
+ те може да се променят – провери на https://v
+ arna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: физическо въ
+ зпитание и спорт\; музика и физическо въз
+ питание и спорт
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aptitude-e68c2daf@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Резултати от изпитите за проверка на
+  способностите (до 2 юли 2027)
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от изпитите за проверка 
+ на способностите (до 2 юли 2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

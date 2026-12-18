@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Резултати от 3. етап на класиране
+BEGIN:VEVENT
+UID:admission-a4a93ee4@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Резултати от 3. етап на класиране
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/zapoved-grafik
+ 2027-2028-31082026.pdf\nДатите може да се променят 
+ – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Резултати от 3. етап на класиране
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

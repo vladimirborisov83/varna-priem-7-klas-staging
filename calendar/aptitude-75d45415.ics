@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//varna.gimnazii.eu//Priem//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Изпит за способности: изобразител
+ но изкуство
+BEGIN:VEVENT
+UID:aptitude-75d45415@varna.gimnazii.eu
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Изпит за способности: изобразително 
+ изкуство
+DESCRIPTION:Източник: https://www.mon.bg/nfs/2026/08/1-ministar_zap
+ oved_competitions-31082026.pdf\nДатите може да се проме
+ нят – провери на https://varna.gimnazii.eu/#dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Изпит за способности: изобразител
+ но изкуство
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
